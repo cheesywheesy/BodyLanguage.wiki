@@ -4,7 +4,6 @@
 
 # FillMeUp
 * Overview and short description
-
 * [Triggers](https://github.com/cheesywheesy/BodyLanguage/wiki/Triggers)
 * [Settings](https://github.com/cheesywheesy/BodyLanguage/wiki/Settings)
 
