@@ -10,3 +10,7 @@
 * [Forces](https://github.com/cheesywheesy/BodyLanguage/wiki/Forces)
 
  ## PoseMe
+
+## ReadMyLips
+## TouchMe
+### WatchMe
