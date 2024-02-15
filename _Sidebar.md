@@ -7,4 +7,4 @@
 * [Triggers](https://github.com/cheesywheesy/BodyLanguage/wiki/Triggers)
 * [Settings](https://github.com/cheesywheesy/BodyLanguage/wiki/Settings)
 * [Bulge](https://github.com/cheesywheesy/BodyLanguage/wiki/Bulge)
-
+* [Forces](https://github.com/cheesywheesy/BodyLanguage/wiki/Forces)
