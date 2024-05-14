@@ -6,10 +6,10 @@ This is not intended to run alongside with VAMMoan or other bulgers for the bell
 
 BodyLanguage consists of the following plugins. 
 
-* [FillMeUp](https://github.com/cheesywheesy/BodyLanguage/wiki/Overview-and-short-description)
+* [FillMeUp](https://github.com/cheesywheesy/BodyLanguage/wiki/Plugin:-FillMeUp)
 * [PoseMe](https://github.com/cheesywheesy/BodyLanguage/wiki/PoseMe)
 * [ReadMyLips](https://github.com/cheesywheesy/BodyLanguage/wiki/ReadMyLips)
-* [TouchMe](https://github.com/cheesywheesy/BodyLanguage/wiki/TouchMe)
+* [TouchMe](https://github.com/cheesywheesy/BodyLanguage/wiki/Plugin:-TouchMe)
 * [WatchMe](https://github.com/cheesywheesy/BodyLanguage/wiki/WatchMe)
 
 
