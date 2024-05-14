@@ -20,6 +20,10 @@ FillMeUp is used for automated handling of all your fun needs. Right now it work
 ![image](https://github.com/cheesywheesy/BodyLanguage/assets/111362056/362dac09-9e59-44c4-aca4-267c6fec0e61)
 
 # Triggers
+## Trigger info
+
+![image](https://github.com/cheesywheesy/BodyLanguage/assets/111362056/1fb72334-1843-46dc-ba04-b3d96ce866a2
+
 # Settings
 # Forces
 # Bulge
