@@ -10,6 +10,6 @@ BodyLanguage consists of the following plugins.
 * [PoseMe](https://github.com/cheesywheesy/BodyLanguage/wiki/PoseMe)
 * [ReadMyLips](https://github.com/cheesywheesy/BodyLanguage/wiki/Plugin:-ReadMyLips)
 * [TouchMe](https://github.com/cheesywheesy/BodyLanguage/wiki/Plugin:-TouchMe)
-* [WatchMe](https://github.com/cheesywheesy/BodyLanguage/wiki/WatchMe)
+* [WatchMe](https://github.com/cheesywheesy/BodyLanguage/wiki/Plugin:-WatchMe)
 
 
