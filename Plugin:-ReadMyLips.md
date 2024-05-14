@@ -1,10 +1,11 @@
-Short overview:
+# Short overview
 This drives expressions.
 The main variable is the stimulation, which is increased by stimuli (slaps, sex slaps, penetrations, random bursts)
 Based on these stimuli expressions are played and altered, VAMMoan sounds are played and an orgasm system is driven.
 Expressions scale with stimulation
 If the stimulation is above the pain threshold another set of expressions is used.
-Orgasm system:
+
+# Orgasm system:
 If the stimulation reaches 1 (default) the model orgasms. This means the following:
 The orgasm lasts 30s
 During the first 10s VAMMoan orgasm sounds are played
