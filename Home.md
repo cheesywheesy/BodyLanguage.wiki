@@ -8,7 +8,7 @@ BodyLanguage consists of the following plugins.
 
 * [FillMeUp](https://github.com/cheesywheesy/BodyLanguage/wiki/Plugin:-FillMeUp)
 * [PoseMe](https://github.com/cheesywheesy/BodyLanguage/wiki/PoseMe)
-* [ReadMyLips](https://github.com/cheesywheesy/BodyLanguage/wiki/ReadMyLips)
+* [ReadMyLips](https://github.com/cheesywheesy/BodyLanguage/wiki/Plugin:-ReadMyLips)
 * [TouchMe](https://github.com/cheesywheesy/BodyLanguage/wiki/Plugin:-TouchMe)
 * [WatchMe](https://github.com/cheesywheesy/BodyLanguage/wiki/WatchMe)
 
