@@ -37,3 +37,10 @@ FillMeUp is used for automated handling of all your fun needs. Right now it work
 This is where the magic happens
 
 ![image](https://github.com/cheesywheesy/BodyLanguage/assets/111362056/66eb0950-6a92-4ee4-aacb-31375e98d724)
+
+"Proximity" triggers for each orifice. These let you trigger things if something enters the proximity of the orifice.
+Option "Auto Toggle Penis Tip". This is needed for my animation workflow. I animate the male hip and penis tip to allow for harder thrusting and more control. I don't use divining rod any more. But this invokes problems on transitions cause I want the tip to be off while not fucking. This option automatically changes the tip controller states to "on" once the tip enters the proximity and sets it to "off" again once the penetration ends. See vid below for an example. Hit me up if you have questions regarding the workflow.
+Debug mode (tab)
+Lets you inspect and change the scale of the proximities (white bulbs)
+Lets you inspect and offset the enter triggers of the orifices (yellow dots). I was told that some morphs like body scale misalign them. With this you are able to make them fit again. See the picture below for a reference how they're supposed to be aligned.
+
