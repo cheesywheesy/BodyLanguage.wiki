@@ -1,6 +1,34 @@
 # Overview
+Added in BodyLanguage version 50.
 
-- Poses
+*Important Note* Please use only one instance of PoseMe per scene!! Keep the ones in other BL instances untouched!
+General pose features
+
+# Poses
+Poses manage all actors in the scene at once (persons and dildos).
+Actors stored with the poses but not present in the scene will be ignored.
+All other actors are stored relative to the containing atom (female).
+You can decide later on if you want the root to be restored (position and rotation in world space) or if the root of the containing atom should stay in place. Then all other actors will be aligned relative to that.
+Poses restore the precise shape of the dildo to make sure it does what it is supposed to.
+You can decide if the head rotation should be restored with the pose. This is useful if you use MacGruber Gaze and don't want the head to snap with the new pose, only to be driven back to you afterwards.
+Poses can store and restore the current force settings from FMU.
+You can change atom names while editing, but on load the atom names have to match the names in the pose.
+
+Scene creation
+On reload of the plugin the pose setup from the last loaded or saved scene json are restored.
+Poses have a distinct order.
+You can change the order on the fly.
+Poses are stored within the scene json. You don't have to deal with loose files, but...
+You can store poses to a personal library and load them later on in other scenes.
+Each pose has an onPoseEnter and an onPoseExit trigger. While this whole Pose+Force system is meant to replace timeline for simple scenes, you can use this to e.g. start an idle animation if it's not a fucking pose. Just don't store the pose within timeline.
+The triggers are stored within the pose if you export it. Make sure you have the dependencies ready while loading it. It won't throw an error though if you haven't, so no need to create triggering and non triggering poses separately.
+Scene progression (poses) can be driven by external triggers, but i highly recommend...
+Automatic scene navigation UI
+For each pose a 2D UI button is generated. No VR-support for now!
+Buttons can either be plain grey or feature a screenshot of the pose.
+Buttons are automatically laid out to a grid, which is highly configurable.
+The grid dynamically adjusts to your window dimensions.
+
 - Cameras & Camera Transitions
 - Idles
 - Story
