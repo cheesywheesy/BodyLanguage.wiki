@@ -3,10 +3,10 @@ This plugin aims to simulate real life reactions to the things you do to your mo
 This is not intended to run alongside with VAMMoan or other bulgers for the belly. You can mix and match, but you have to decide which moans/sex slaps/bulging you want by disabling either one or the other.
 
 BodyLanguage consists of the following modules:
-* [FillMeUp](https://github.com/cheesywheesy/BodyLanguage/wiki/Plugin:-FillMeUp)
-* [PoseMe](https://github.com/cheesywheesy/BodyLanguage/wiki/Plugin:-PoseMe)
-* [ReadMyLips](https://github.com/cheesywheesy/BodyLanguage/wiki/Plugin:-ReadMyLips)
-* [TouchMe](https://github.com/cheesywheesy/BodyLanguage/wiki/Plugin:-TouchMe)
-* [WatchMe](https://github.com/cheesywheesy/BodyLanguage/wiki/Plugin:-WatchMe)
+* [FillMeUp](https://github.com/cheesywheesy/BodyLanguage/wiki/Module-FillMeUp)
+* [PoseMe](https://github.com/cheesywheesy/BodyLanguage/wiki/Module-PoseMe)
+* [ReadMyLips](https://github.com/cheesywheesy/BodyLanguage/wiki/Module-ReadMyLips)
+* [TouchMe](https://github.com/cheesywheesy/BodyLanguage/wiki/Module-TouchMe)
+* [WatchMe](https://github.com/cheesywheesy/BodyLanguage/wiki/Module-WatchMe)
 
 
