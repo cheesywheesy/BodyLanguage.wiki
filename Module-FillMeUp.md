@@ -68,3 +68,9 @@ With this you are able to make them fit again.
 See the picture below for a reference how they're supposed to be aligned.
 
 ![BL17.FMU_Triggers1.png](images/BL17.FMU_EnterTriggers1.png)
+
+# Usage Tips
+
+Quick animation tip: If you parent the penis tip to the hip (not the controller) you don't really need DiviningRod to force it in and it yields very good results with my forces!
+Aim is not the problem for me because of the magnetic feature. But the dick won't go in if it's of reasonable size and all penis controllers are off. So I put the tip to on. Most of the times I can put it off as soon as it's in, but it doesn't hurt if it stays on in my experience.
+Now (with tip on and parented) you can either use the hip or the base to put the male hip into place.
