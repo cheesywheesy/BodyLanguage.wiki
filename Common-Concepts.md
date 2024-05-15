@@ -15,8 +15,18 @@ In the interest of mental organization, the concepts are divided into a number o
 
 # Physics Concepts
 ## Force and Torque
+
 ## Quickness
+Well, that's kinda how physics work in general. If you have force acting on a body which rapidly changes direction it won't lead to much movement, because forcees lead to acceleration in the first place. And if the acceleration hasn't much time to act on the body cause the direction changes shortly after, there won't be much gain in speed.
+
+This is even more so true in VaM, because forces build up "slowly". You can see that in timeline: Fast moving controllers lead to small amplitudes. Hence I don't like the speed parameter in timeline.
+
+In BL you should not only increase the amplitude, but also the quickness. This determines how fast the forces build up and change direction. With high quickness you can have a high amplitude while having a low period (high frequency).
+
 ## Period 
+
+Period is the time that is needed to fulfill a full cycle and quickness manages how quickly the force builds up in one direction. If period is low (high frequency) and quickness is low there will be just a tiny wiggle. If the quickness is high it will be a furious fucking.
+If period is high (low frequency) there can be either huge strokes (high quickness) or slow fucking (low quickness).
 
 # Statistics Concepts
 
