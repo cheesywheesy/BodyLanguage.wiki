@@ -32,3 +32,9 @@ The grid dynamically adjusts to your window dimensions.
 - Cameras & Camera Transitions
 - Idles
 - Story
+
+# Controls & Hotkeys
+When clicking on the camera buttons:
+* Middle mouse button always (re)applies the pose without changing the camera.
+* Left mouse button translates to the next angle without reapplying the pose (when clicking the same button).
+* Right mouse button will select the previous angle.
