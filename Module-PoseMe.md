@@ -4,7 +4,10 @@ Added in BodyLanguage version 50.
 *Important Note* Please use only one instance of PoseMe per scene!! Keep the ones in other BL instances untouched!
 General pose features
 
-# Poses
+# Features
+This section covers the major systems and how they interact with one another at a conceptual level.
+
+## Poses
 Poses manage all actors in the scene at once (persons and dildos).
 Actors stored with the poses but not present in the scene will be ignored.
 All other actors are stored relative to the containing atom (female).
@@ -33,7 +36,15 @@ The grid dynamically adjusts to your window dimensions.
 - Idles
 - Story
 
+# User Interface
+This section shows the user interface and how the user can use it to interact with the above features at a nut-and-bolt level.
+
+# Recipes
+This section covers how to do common tasks step-by-step.
+
 # Controls & Hotkeys
+This section contains a reference for hotkeys and implicit controls.
+
 When clicking on the camera buttons:
 * Middle mouse button always (re)applies the pose without changing the camera.
 * Left mouse button translates to the next angle without reapplying the pose (when clicking the same button).
