@@ -1,5 +1,5 @@
 # Overview
-FillMeUp is used for automated handling of all your fun needs.
+FillMeUp is used for automated handling of all your fun needs. It can handle vaginal and anal sex, blow jobs, hand jobs, boob jobs. It can also handle finger-sucking, some kissing, cunnilingus, and sex toys (essentially, you can replace the penis in the above sex acts with any physical collider, e.g. tongues and dildos). 
 
 # Configuration
 Right now it works on the following areas: 
