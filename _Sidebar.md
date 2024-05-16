@@ -1,18 +1,18 @@
 # BodyLanguage
 * [Welcome](https://github.com/cheesywheesy/BodyLanguage/wiki)
-* [Getting started](../Getting-started)
+* [Getting started](https://github.com/cheesywheesy/BodyLanguage/wiki/Getting-started)
 
 ## FillMeUp
-* [Overview](../Module-FillMeUp#overview)
-* [Triggers](../Module-FillMeUp#triggers)
-* [Settings](../Module-FillMeUp#settings)
-* [Bulge](../Module-FillMeUp#bulge)
-* [Forces](../Module-FillMeUp#forces)
+* [Overview](https://github.com/cheesywheesy/BodyLanguage/wiki/Module-FillMeUp#overview)
+* [Triggers](https://github.com/cheesywheesy/BodyLanguage/wiki/Module-FillMeUp#triggers)
+* [Settings](https://github.com/cheesywheesy/BodyLanguage/wiki/Module-FillMeUp#settings)
+* [Bulge](https://github.com/cheesywheesy/BodyLanguage/wiki/Module-FillMeUp#bulge)
+* [Forces](https://github.com/cheesywheesy/BodyLanguage/wiki/Module-FillMeUp#forces)
 
 ## PoseMe
 
 ## ReadMyLips 
-* [Overview](../Module-ReadMyLips#overview)
+* [Overview](https://github.com/cheesywheesy/BodyLanguage/wiki/Module-ReadMyLips#overview)
 
 ## TouchMe
 
