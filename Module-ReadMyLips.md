@@ -5,7 +5,10 @@ Based on these stimuli expressions are played and altered, VAMMoan sounds are pl
 Expressions scale with stimulation
 If the stimulation is above the pain threshold another set of expressions is used.
 
-# Orgasm System
+# Features
+Cover the main features at a high level
+
+## Orgasm System
 If the stimulation reaches 1 (default) the model orgasms. This means the following:
 The orgasm lasts 30s
 During the first 10s VAMMoan orgasm sounds are played
@@ -14,6 +17,9 @@ The orgasms are counted and with each of them the stim regression is increased i
 The model can "recover" from an orgasm (count reduces by 1) after 120s (default) to regain sensitivity.
 The whole system is meant to be very dynamic. Each pace of action will lead to a certain amount of stimulation, and it will only eventually lead to an orgasm. Time is rather irrelevant. It's not like "have sex => orgasm". You have to reach the pleasure level needed, and this gets increasingly harder with each orgasm reached. But as said above, she'll recover from these. So give her some time and you can eventually reach the next one with her! Have fun doing so ;)
 Question: Would you like to be informed about the total orgasm count without the ones recovered from? Maybe with a "time needed" value too, to achieve some nice "high scores". Like a mini game, would be fun, huh? Tell me in the discussion or reviews!
+
+# User Interface
+Cover interfaces at a nut-and-bolt level
 
 ---
 
