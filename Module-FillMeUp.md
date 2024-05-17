@@ -74,3 +74,15 @@ See the picture below for a reference how they're supposed to be aligned.
 Quick animation tip: If you parent the penis tip to the hip (not the controller) you don't really need DiviningRod to force it in and it yields very good results with my forces!
 Aim is not the problem for me because of the magnetic feature. But the dick won't go in if it's of reasonable size and all penis controllers are off. So I put the tip to on. Most of the times I can put it off as soon as it's in, but it doesn't hurt if it stays on in my experience.
 Now (with tip on and parented) you can either use the hip or the base to put the male hip into place.
+
+---
+Current state of the sync feature:
+The forces are divided into sync-groups, e.g. crotch + throat, which handle the syncing between the forces inside.
+You can choose the mode of the group. Options are Priority, First served, Randomized or Disabled
+![](https://media.discordapp.net/attachments/1141810474032312500/1187503757928435812/image.png?ex=6647c90e&is=6646778e&hm=0d015d0545b91bbbf9adfe42d045a872a156112a6c7e8ef7f233cfbf4478083a&)
+In priority mode you can set up priorities for each orifice's forces (female and male). Between all active forces the one with the lowest number (1) acts as the driver. You can also set the priority to 0 for a force, which means it is unmanaged. In this case it can't be the driver and it is driven independently.
+In "First Served" mode the force first activated acts as the driver for all the ones to follow.
+In "Randomized" mode the driver changes periodically on a randomized basis. You can set a mean and a delta for the randomization period.
+
+![](https://media.discordapp.net/attachments/1141810474032312500/1187505407111999630/image.png?ex=6647ca97&is=66467917&hm=289f59c1e74265e1ec3076215473d98e7075d8c6aaef62affef7881cafaf3460&)
+"Disabled" means all forces within are unmanaged.
