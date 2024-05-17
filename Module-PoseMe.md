@@ -42,6 +42,17 @@ This section shows the user interface and how the user can use it to interact wi
 # Recipes
 This section covers how to do common tasks step-by-step.
 
+## How to Move Pose
+
+One of the core features of poses is that you can select if you want the root to be restored, based on position and rotation. This allows poses to be moved. To move a pose to another location:
+
+1. Untick "Restore Root".
+** This makes the pose happen where the main controller of the female atom.
+** Every other atom stored with the pose is stored relative to this controller. If you move or rotate it and reload the pose, everything will move and rotate with it.
+2. Move and rotate the female atom into a suitable new location and rotation.
+3. Update the pose and check restore root. ** Now you can safely set up other poses in other places by moving the controllers.
+** The updated pose will restore to the new position.
+
 # Controls & Hotkeys
 This section contains a reference for hotkeys and implicit controls.
 
