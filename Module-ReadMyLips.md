@@ -14,3 +14,15 @@ The orgasms are counted and with each of them the stim regression is increased i
 The model can "recover" from an orgasm (count reduces by 1) after 120s (default) to regain sensitivity.
 The whole system is meant to be very dynamic. Each pace of action will lead to a certain amount of stimulation, and it will only eventually lead to an orgasm. Time is rather irrelevant. It's not like "have sex => orgasm". You have to reach the pleasure level needed, and this gets increasingly harder with each orgasm reached. But as said above, she'll recover from these. So give her some time and you can eventually reach the next one with her! Have fun doing so ;)
 Question: Would you like to be informed about the total orgasm count without the ones recovered from? Maybe with a "time needed" value too, to achieve some nice "high scores". Like a mini game, would be fun, huh? Tell me in the discussion or reviews!
+
+---
+
+Got a Question Read my Lips the Threshold from the Displeased Settings at Low and High Stimuli I dont get it in my Brain.
+Playing with the Sliders I noticed no visible Change😞.
+The very old Setting with the one Threshold from Joy to Pain was simple and intuitiv could we bring the old Option back?
+
+They set how "resistant" she is from getting displeased by stimuli on the 2 ends of the stimulation range. At low stim shes more sensitive and on high stim she likes it a little rougher.
+No, I won't change this back.
+
+---
+
