@@ -56,6 +56,9 @@ One of the core features of poses is that you can select if you want the root to
 # Controls & Hotkeys
 This section contains a reference for hotkeys and implicit controls.
 
+* Right Ctrl + P: Add a new pose
+* Right Ctrl + I: Update the current pose
+
 When clicking on the camera buttons:
 * Middle mouse button always (re)applies the pose without changing the camera.
 * Left mouse button translates to the next angle without reapplying the pose (when clicking the same button).
