@@ -5,13 +5,13 @@ Concepts specific to a single module will be documented in that module instead o
 
 In the interest of mental organization, the concepts are divided into a number of categories. At the moment, the categories are:
 * Physics: Concerns how physical entities work and interact in VaM. The concepts covered under this category are:
-** Force and Torque
-** Quickness
-** Period
+    * Force and Torque
+    * Quickness
+    * Period
 * Statistical: Deals with how values are generated, and how likely certain values are to occur. The concepts under this category are:
-** Mean and Delta
-** Normal distribution 
-** One-sided distribution
+    * Mean and Delta
+    * Normal distribution 
+    * One-sided distribution
 
 # Physics Concepts
 ## Force and Torque
