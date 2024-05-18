@@ -8,7 +8,7 @@ General pose features
 This section covers the major systems and how they interact with one another at a conceptual level.
 
 ## Poses
-Poses manage all actors in the scene at once (persons and dildos).
+Poses manage all actors in the scene at once (persons and toys).
 Actors stored with the poses but not present in the scene will be ignored.
 All other actors are stored relative to the containing atom (female).
 You can decide later on if you want the root to be restored (position and rotation in world space) or if the root of the containing atom should stay in place. Then all other actors will be aligned relative to that.
