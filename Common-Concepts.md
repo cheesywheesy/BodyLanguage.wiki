@@ -40,3 +40,6 @@ One-sided simply cuts one side of the curve and adds it to the other side. Norma
 
 ## Period Ratio
 PeriodRatio divides the period into 2 halves (in and out). If it's let's say 0.75 the inward force will act 75% of the time, whereas the outward force will act only 25% of the total period time. This leads to a generally more inward position and the inward thrust is more pronounced than the outward one.
+
+# References
+* [Person Atom Basics](https://hub.virtamate.com/wiki/person_atom_basics/)
