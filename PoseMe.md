@@ -90,8 +90,6 @@ While playing or BL posing the toggle needs to be on.
 
 If you want to add an animation to a pose set it up in timeline first while already in that pose, then uncheck the toggle and animate. When done check the toggle.
 
-Hmm, there might be a need to document this somewhere. A lot of people will fall into that trap I fear. Sadly I can't automate the steps because there's no way for me to know what you are currently after.
-
 # Controls & Hotkeys
 This section contains a reference for hotkeys and implicit controls.
 
