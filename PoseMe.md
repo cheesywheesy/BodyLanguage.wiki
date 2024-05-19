@@ -56,7 +56,7 @@ One of the core features of poses is that you can select if you want the root to
 # Gotchas, Known Issues & Work-arounds
 
 ## Interaction with Timeline
-
+### Problem
 [](https://discord.com/channels/1141808417795743744/1168360876819091557/1221843093871923260)
 
 I remember make a Scene.
@@ -78,9 +78,19 @@ I see no issues here. You don't even have to stop timeline. But it will snap the
 
 You seem to have misunderstood how timeline works though. As soon as you have a section with targets it will update the key frames as you move the targeted controllers. So if you have a timeline animation set up (not running) and want to do another BL pose, you'll overwrite the key frames of that animation. The same thing happens if you load a BL pose, because this changes the controller positions -> key frames of the selected TL animation are changed.
 
+### Solution
 Use this to lock timeline from updating things on the fly. (More -> Options)
 ![Timeline more options page](https://media.discordapp.net/attachments/1168360876819091557/1221843093649621182/image.png?ex=664b6c0e&is=664a1a8e&hm=f0981ead9f7bb37992aa030e304040ed0d20094a6db37c7efa80167d1631bcf2&)
 
+### Explanation
+Whenever you move a TL target the current key of the selected animation is overridden. The thing is, that without BL you added a new animation in TL for the next pose. Hence you're overriding this, instead of the previous one.
+So yeah, either add a new TL animation before setting up a new BL pose and trigger this animation on pose load or try making use of the above toggle.
+
+While playing or BL posing the toggle needs to be on.
+
+If you want to add an animation to a pose set it up in timeline first while already in that pose, then uncheck the toggle and animate. When done check the toggle.
+
+Hmm, there might be a need to document this somewhere. A lot of people will fall into that trap I fear. Sadly I can't automate the steps because there's no way for me to know what you are currently after.
 
 # Controls & Hotkeys
 This section contains a reference for hotkeys and implicit controls.
