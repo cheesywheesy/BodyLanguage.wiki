@@ -53,6 +53,35 @@ One of the core features of poses is that you can select if you want the root to
 3. Update the pose and check restore root. ** Now you can safely set up other poses in other places by moving the controllers.
 ** The updated pose will restore to the new position.
 
+# Gotchas, Known Issues & Work-arounds
+
+## Interaction with Timeline
+
+[](https://discord.com/channels/1141808417795743744/1168360876819091557/1221843093871923260)
+
+I remember make a Scene.
+Pose1 without TL.
+Pose2 Male TL Animation added both Hands as Targets simple Wanking Loop right Hand.
+On Pose Enter Play Anim 1
+On Pose Exit Stop if Playing.
+Then create Pose 3 without TL.
+Then create Pose 4 with TL again Both Hands right Hand shoving down her throat, Set Triggers as before.
+Create Pose5 simple Doggystyle.
+
+After that switching between Poses Hand Positions are wrong in Pose 2 and Pose 4 but only If switching from P2 to 3 and to 4.
+From 1 to 2 its still right.
+
+Could it be that the Targets in TL are still active while Posing.
+Maybe I forgot to uncheck them.
+
+I see no issues here. You don't even have to stop timeline. But it will snap the controllers back and destroy the BL pose.
+
+You seem to have misunderstood how timeline works though. As soon as you have a section with targets it will update the key frames as you move the targeted controllers. So if you have a timeline animation set up (not running) and want to do another BL pose, you'll overwrite the key frames of that animation. The same thing happens if you load a BL pose, because this changes the controller positions -> key frames of the selected TL animation are changed.
+
+Use this to lock timeline from updating things on the fly. (More -> Options)
+![Timeline more options page](https://media.discordapp.net/attachments/1168360876819091557/1221843093649621182/image.png?ex=664b6c0e&is=664a1a8e&hm=f0981ead9f7bb37992aa030e304040ed0d20094a6db37c7efa80167d1631bcf2&)
+
+
 # Controls & Hotkeys
 This section contains a reference for hotkeys and implicit controls.
 
