@@ -1,1 +1,1 @@
-For more information, help, or if you just want to chat, join our [Discord](https://discord.gg/aCEBSyYMw7).
+For more information, help, or just chatting, join our [Discord](https://discord.gg/aCEBSyYMw7).
