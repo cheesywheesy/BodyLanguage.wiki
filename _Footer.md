@@ -1,1 +1,1 @@
-Footer?
+For more information, help, or if you just want to chat, join our [Discord](https://discord.gg/aCEBSyYMw7).
