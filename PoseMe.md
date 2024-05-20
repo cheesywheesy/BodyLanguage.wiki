@@ -97,7 +97,7 @@ This section contains a reference for hotkeys and implicit controls.
 * Right Ctrl + I: Update the current pose
 * Shift Click on the "Move Pose" button: Moves the pose in the pose order by steps of ten.
 
-When clicking on the camera buttons:
+When clicking on the camera buttons (default settings):
 * Middle mouse button always (re)applies the pose without changing the camera.
 * Left mouse button translates to the next angle without reapplying the pose (when clicking the same button).
 * Right mouse button will select the previous angle.
