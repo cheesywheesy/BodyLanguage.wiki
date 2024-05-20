@@ -95,6 +95,7 @@ This section contains a reference for hotkeys and implicit controls.
 
 * Right Ctrl + P: Add a new pose
 * Right Ctrl + I: Update the current pose
+* Shift Click on the "Move Pose" button: Moves the pose in the pose order by steps of ten.
 
 When clicking on the camera buttons:
 * Middle mouse button always (re)applies the pose without changing the camera.
