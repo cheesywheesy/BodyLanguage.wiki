@@ -1,3 +1,13 @@
+# Get started with CheesyPluginSuite (recommended)
+1. In Virt-a-Mate, install [CheesyPluginSuite](http://hub.virtamate.com/resources/cheesypluginsuite.39196/).
+    - Alternatively, you can download it manually and put it in your `AddonPackages` folder.
+    - If you downloaded the package manually, restart Virt-a-Mate.
+2. Add CheesyPluginSuite to Session Preset and save it as default.
+
+CheesyPluginSuite will install all necessary dependencies needed by BodyLanguage, and will automatically keep your BodyLanguage packages up-to-date.
+
+---
+
 Hey there, nice to have you on board!
 You have to load BL on a female, not as a session plugin. FocusOnMe is the session plugin needed to use watch me. The PluginSuite goes into sessions too, but it only updates BL and my other plugins.
 
