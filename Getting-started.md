@@ -4,7 +4,19 @@
     - If you downloaded the package manually, restart Virt-a-Mate.
 2. Add CheesyPluginSuite to Session Preset and save it as default.
 
-CheesyPluginSuite will install all necessary dependencies needed by BodyLanguage, and will automatically keep your BodyLanguage packages up-to-date.
+CheesyPluginSuite will install all necessary dependencies needed by BodyLanguage, and will automatically keep your BodyLanguage packages up-to-date. If for some reason, you prefer to install or update your packages manually, see [Get started manually](#get-started-manually).
+
+# Get started manually
+1. In Virt-a-Mate, install the following plugins, or download manually and put them into your `AddonPackages` folder:
+    - [BodyLanguage](http://hub.virtamate.com/resources/cheesypluginsuite.39196/)
+    - [BodyLanguage Resources](http://hub.virtamate.com/resources/cheesypluginsuite.39196/)
+    - [FocusOnMe!](http://hub.virtamate.com/resources/cheesypluginsuite.39196/)
+2. Add `FocusOnMe` to Session Preset and (optionally) update the user default. This is needed to use the [[WatchMe]] module.
+
+# Create a scene
+1. Pose the characters.
+2. Add a pose in PoseMe
+3. repeat
 
 ---
 
