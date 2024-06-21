@@ -43,8 +43,9 @@ At the top of the PoseMe UI, you will see a row of tabs showing available PoseMe
 Click on each one to reveal the UI relevant to each one.
 As BodyLanguage gets updated, the number and layout of these tabs can change.
 
-![BL70.PM.Tabs.png](images/BL70.PM.Tabs.png)
-*Tabs showing functions in BodyLanguage version 70*
+| ![BL70.PM.Tabs.png](images/BL70.PM.Tabs.png)        |
+|-----------------------------------------------------|
+| *Tabs showing functions in BodyLanguage version 70* |
 
 ## Pose Tab
 ![BL70.PM.Pose.png](images/BL70.PM.Pose.png)
