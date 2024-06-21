@@ -39,6 +39,44 @@ The grid dynamically adjusts to your window dimensions.
 # User Interface
 This section shows the user interface and how the user can use it to interact with the above features at a nut-and-bolt level.
 
+At the top of the PoseMe UI, you will see a row of tabs showing available PoseMe functions.
+Click on each one to reveal the UI relevant to each one.
+As BodyLanguage gets updated, the number and layout of these tabs can change.
+
+![BL70.PM.Tabs.png](images/BL70.PM.Tabs.png)
+*Tabs showing functions in BodyLanguage version 70*
+
+## Pose Tab
+![BL70.PM.Pose.png](images/BL70.PM.Pose.png)
+
+## Dialogs Tab
+![BL70.PM.Dialogs.png](images/BL70.PM.Dialogs.png)
+
+## Actions Tab
+![BL70.PM.Actions.png](images/BL70.PM.Actions.png)
+
+## Movement Tab
+![BL70.PM.Movement.png](images/BL70.PM.Movement.png)
+
+## Gaze Tab
+![BL70.PM.Gaze.png](images/BL70.PM.Gaze.png)
+
+## Levels Tab
+![BL70.PM.Levels.png](images/BL70.PM.Levels.png)
+
+## Cinematic Tab
+![BL70.PM.Cinematic.png](images/BL70.PM.Cinematic.png)
+
+## Extract Tab
+![BL70.PM.Extract.png](images/BL70.PM.Extract.png)
+
+## General Tab
+![BL70.PM.General.png](images/BL70.PM.General.png)
+
+## Input Tab
+![BL70.PM.Input.png](images/BL70.PM.Input.png)
+
+
 # Recipes
 This section covers how to do common tasks step-by-step.
 
