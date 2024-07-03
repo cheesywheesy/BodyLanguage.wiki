@@ -38,7 +38,7 @@ The grid dynamically adjusts to your window dimensions.
 -->
 
 ## Cameras
-Each Camera is represents a point of view in a pose. Each [Pose](#Pose) has at least one Camera, but may have more. If the Pose has multiple Cameras, the user can switch between them without affecting the Pose or interrupting the actions.
+Each Camera is represents a point of view in a [Pose](#Poses). Each Pose has at least one Camera, but may have more. If the Pose has multiple Cameras, the user can switch between them without affecting the Pose or interrupting the actions.
 
 Each Camera has an order that determines which Camera is next when the user cycles among available camera.
 
