@@ -19,7 +19,8 @@ You can decide if the head rotation should be restored with the pose. This is us
 
 Poses can store and restore the current force settings from FMU.
 
-**Note**: You can change atom names while editing, but *on load the atom names have to match the names in the pose*.
+> [!NOTE]
+> You can change atom names while editing, but on load the atom names have to match the names in the pose.
 
 <!--
 Scene creation
