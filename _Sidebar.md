@@ -19,5 +19,8 @@
 * [Overview](https://github.com/cheesywheesy/BodyLanguage/wiki/ReadMyLips#overview)
 
 ## TouchMe
+* [Overview](https://github.com/cheesywheesy/BodyLanguage/wiki/TouchMe#overview)
+* [Features](https://github.com/cheesywheesy/BodyLanguage/wiki/TouchMe#features)
 
 ## WatchMe
+* [Overview](https://github.com/cheesywheesy/BodyLanguage/wiki/WatchMe#overview)
