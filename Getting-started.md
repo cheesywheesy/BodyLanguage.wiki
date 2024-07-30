@@ -14,7 +14,7 @@ but feel free to use the manual approach instead if you want to exclude CheesyPl
 2. Add `CheesyPluginSuite` to Session Preset and save it as default.
 
 > [!TIP]
-> CheesyPluginSuite will install all necessary dependencies needed by BodyLanguage, and will automatically keep your BodyLanguage packages up-to-date. If for some reason, you prefer to install or update your packages manually, see [Get started manually](#get-started-manually).
+> CheesyPluginSuite will install all necessary dependencies needed by BodyLanguage, and will automatically keep your BodyLanguage packages up-to-date.
 
 
 # Get started manually
