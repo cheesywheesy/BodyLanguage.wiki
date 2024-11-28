@@ -51,6 +51,27 @@ The triggers are stored within the pose if you export it. Make sure you have the
 - Idles
 - Story
 
+## Gaze
+Gaze was added in BodyLanguage version 61.
+
+This feature drives eye and head movement by forces. It does not affect the head controller, so the head can be manually controlled or animated (via Timeline, for example).
+
+Gaze can be enabled for any character in the scene.
+
+You can add as many custom targets as you want (native objects and CUAs). The saccades is "natural" and will focus on actual vertices of the meshes inside.
+
+There's a dedicated environment slot. Specific random objects inside the environment will be targeted (and then some vertices within).
+
+A character's base interest in objects is configurable. Actual interest is dynamic,  based on proximity and speed (and maybe arousal).
+
+Gaze reacts to touches. Parameters are exposed to account for different moods.
+
+The character will not look at occluded objects. They will look at objects they can see in a mirror. Mirrors are physically accurate, reflecting their size and the occlusion of the virtual targets.
+
+User can choose a specific target and call an action to focus on this target now (like staring at a phone).
+
+Changes in Gaze configurations are saved to the Pose immediately when they are made.
+
 # User Interface
 This section shows the user interface and how the user can use it to interact with the above features at a nut-and-bolt level.
 
