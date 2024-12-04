@@ -1,7 +1,7 @@
 # Overview
 Added in BodyLanguage version 50.
 
-*Important Note* Please use only one instance of PoseMe per scene!! Keep the ones in other BL instances untouched!
+*Important Note* Please use only one ins tance of PoseMe per scene!! Keep the ones in other BL instances untouched!
 General pose features
 
 # Features
@@ -96,7 +96,37 @@ As BodyLanguage gets updated, the number and layout of these tabs can change.
 ![BL70.PM.Movement.png](images/BL70.PM.Movement.png)
 
 ## Gaze Tab
+Gaze has sub-tabs to customize its behavior and performance:
+![BL71.PM.Gaze.Tabs.png](images/BL71.PM.Gaze.Tabs.png)
+
+### Gaze Behavior
 ![BL70.PM.Gaze.png](images/BL70.PM.Gaze.png)
+
+| Setting / Button                                                                                           | Description             |
+|------------------------------------------------------------------------------------------------------------|-------------------------|
+| ![BL71.PM.Gaze.Behavior.FocusTarget.png](images/BL71.PM.Gaze.Behavior.FocusTarget.png)                     | Focus Target            |
+| ![BL71.PM.Gaze.Behavior.FocusDuration.png](images/BL71.PM.Gaze.Behavior.FocusDuration.png)                 | Force Duration          |
+| ![BL71.PM.Gaze.Behavior.GazeSpeedMean.png](images/BL71.PM.Gaze.Behavior.GazeSpeedMean.png)                 | Gaze Speed Mean         |
+| ![BL71.PM.Gaze.Behavior.GazeSpeedDelta.png](images/BL71.PM.Gaze.Behavior.GazeSpeedDelta.png)               | Gaze Speed Delta        |
+| ![BL71.PM.Gaze.Behavior.SubTargetTimeMean.png](images/BL71.PM.Gaze.Behavior.SubTargetTimeMean.png)         | SubTarget Time Mean     |
+| ![BL71.PM.Gaze.Behavior.SubTargetTimeDelta.png](images/BL71.PM.Gaze.Behavior.SubTargetTimeDelta.png)       | SubTarget Time Delta    |
+| ![BL71.PM.Gaze.Behavior.SubTargetTimeOnesided.png](images/BL71.PM.Gaze.Behavior.SubTargetTimeOnesided.png) | SubTarget Time Onesided |
+| ![BL71.PM.Gaze.Behavior.TargetTimeOnesided.png](images/BL71.PM.Gaze.Behavior.TargetTimeOnesided.png)       | Target Time Onesided    |
+| ![BL71.PM.Gaze.Behavior.GazeStrength.png](images/BL71.PM.Gaze.Behavior.GazeStrength.png)                   | Gaze Strength           |
+| ![BL71.PM.Gaze.Behavior.GazeStrengthBJ.png](images/BL71.PM.Gaze.Behavior.GazeStrengthBJ.png)               | Gaze Strength During BJ |
+| ![BL71.PM.Gaze.Behavior.GazeAngle.png](images/BL71.PM.Gaze.Behavior.GazeAngle.png)                         | Gaze Angle              |
+| ![BL71.PM.Gaze.Behavior.TouchReactionsEnabled.png](images/BL71.PM.Gaze.Behavior.TouchReactionsEnabled.png) | Touch Reactions Enabled |
+| ![BL71.PM.Gaze.Behavior.AutoSwitchTarget.png](images/BL71.PM.Gaze.Behavior.AutoSwitchTarget.png)           | Auto Switch Target      |
+| ![BL71.PM.Gaze.Behavior.SelectRandomTarget.png](images/BL71.PM.Gaze.Behavior.SelectRandomTarget.png)       | Select Random Target    |
+| ![BL71.PM.Gaze.Behavior.FocusNow.png](images/BL71.PM.Gaze.Behavior.FocusNow.png)                           | Focus Now               |
+
+### Gaze Targets
+
+| Setting / Button                                                                                   | Description         |
+|----------------------------------------------------------------------------------------------------|---------------------|
+| ![BL71.PM.Gaze.Targets.AddObject.png](images/BL71.PM.Gaze.Targets.AddObject.png)                   | Add Object          |
+| ![BL71.PM.Gaze.Targets.Environment.png](images/BL71.PM.Gaze.Targets.Environment.png)               | Environment         |
+| ![BL71.PM.Gaze.Targets.EnvironmentEnabled.png](images/BL71.PM.Gaze.Targets.EnvironmentEnabled.png) | Environment Enabled |
 
 ## Levels Tab
 ![BL70.PM.Levels.png](images/BL70.PM.Levels.png)
