@@ -102,23 +102,23 @@ Gaze has sub-tabs to customize its behavior and performance:
 ### Gaze Behavior
 ![BL70.PM.Gaze.png](images/BL70.PM.Gaze.png)
 
-| Setting / Button                                                                                           | Description             |
-|------------------------------------------------------------------------------------------------------------|-------------------------|
-| ![BL71.PM.Gaze.Behavior.FocusTarget.png](images/BL71.PM.Gaze.Behavior.FocusTarget.png)                     | Focus Target            |
-| ![BL71.PM.Gaze.Behavior.FocusDuration.png](images/BL71.PM.Gaze.Behavior.FocusDuration.png)                 | Force Duration          |
-| ![BL71.PM.Gaze.Behavior.GazeSpeedMean.png](images/BL71.PM.Gaze.Behavior.GazeSpeedMean.png)                 | Gaze Speed Mean         |
-| ![BL71.PM.Gaze.Behavior.GazeSpeedDelta.png](images/BL71.PM.Gaze.Behavior.GazeSpeedDelta.png)               | Gaze Speed Delta        |
-| ![BL71.PM.Gaze.Behavior.SubTargetTimeMean.png](images/BL71.PM.Gaze.Behavior.SubTargetTimeMean.png)         | SubTarget Time Mean     |
-| ![BL71.PM.Gaze.Behavior.SubTargetTimeDelta.png](images/BL71.PM.Gaze.Behavior.SubTargetTimeDelta.png)       | SubTarget Time Delta    |
-| ![BL71.PM.Gaze.Behavior.SubTargetTimeOnesided.png](images/BL71.PM.Gaze.Behavior.SubTargetTimeOnesided.png) | SubTarget Time Onesided |
-| ![BL71.PM.Gaze.Behavior.TargetTimeOnesided.png](images/BL71.PM.Gaze.Behavior.TargetTimeOnesided.png)       | Target Time Onesided    |
-| ![BL71.PM.Gaze.Behavior.GazeStrength.png](images/BL71.PM.Gaze.Behavior.GazeStrength.png)                   | Gaze Strength           |
-| ![BL71.PM.Gaze.Behavior.GazeStrengthBJ.png](images/BL71.PM.Gaze.Behavior.GazeStrengthBJ.png)               | Gaze Strength During BJ |
-| ![BL71.PM.Gaze.Behavior.GazeAngle.png](images/BL71.PM.Gaze.Behavior.GazeAngle.png)                         | Gaze Angle              |
-| ![BL71.PM.Gaze.Behavior.TouchReactionsEnabled.png](images/BL71.PM.Gaze.Behavior.TouchReactionsEnabled.png) | Touch Reactions Enabled |
-| ![BL71.PM.Gaze.Behavior.AutoSwitchTarget.png](images/BL71.PM.Gaze.Behavior.AutoSwitchTarget.png)           | Auto Switch Target      |
-| ![BL71.PM.Gaze.Behavior.SelectRandomTarget.png](images/BL71.PM.Gaze.Behavior.SelectRandomTarget.png)       | Select Random Target    |
-| ![BL71.PM.Gaze.Behavior.FocusNow.png](images/BL71.PM.Gaze.Behavior.FocusNow.png)                           | Focus Now               |
+| Setting / Button                                                                                           | Description                                                                                                                                                        |
+|------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ![BL71.PM.Gaze.Behavior.FocusTarget.png](images/BL71.PM.Gaze.Behavior.FocusTarget.png)                     | `Focus Target` manually select a target for the person to look at. When this is changed, the person will turn to look at it (if possible) for a few seconds.       |
+| ![BL71.PM.Gaze.Behavior.FocusDuration.png](images/BL71.PM.Gaze.Behavior.FocusDuration.png)                 | Force Duration                                                                                                                                                     |
+| ![BL71.PM.Gaze.Behavior.GazeSpeedMean.png](images/BL71.PM.Gaze.Behavior.GazeSpeedMean.png)                 | Gaze Speed Mean                                                                                                                                                    |
+| ![BL71.PM.Gaze.Behavior.GazeSpeedDelta.png](images/BL71.PM.Gaze.Behavior.GazeSpeedDelta.png)               | Gaze Speed Delta                                                                                                                                                   |
+| ![BL71.PM.Gaze.Behavior.SubTargetTimeMean.png](images/BL71.PM.Gaze.Behavior.SubTargetTimeMean.png)         | SubTarget Time Mean                                                                                                                                                |
+| ![BL71.PM.Gaze.Behavior.SubTargetTimeDelta.png](images/BL71.PM.Gaze.Behavior.SubTargetTimeDelta.png)       | SubTarget Time Delta                                                                                                                                               |
+| ![BL71.PM.Gaze.Behavior.SubTargetTimeOnesided.png](images/BL71.PM.Gaze.Behavior.SubTargetTimeOnesided.png) | SubTarget Time Onesided                                                                                                                                            |
+| ![BL71.PM.Gaze.Behavior.TargetTimeOnesided.png](images/BL71.PM.Gaze.Behavior.TargetTimeOnesided.png)       | Target Time Onesided                                                                                                                                               |
+| ![BL71.PM.Gaze.Behavior.GazeStrength.png](images/BL71.PM.Gaze.Behavior.GazeStrength.png)                   | `Gaze Strength` is the maximum torque that can be applied to a peron's atom's head and neck.                                                                       |
+| ![BL71.PM.Gaze.Behavior.GazeStrengthBJ.png](images/BL71.PM.Gaze.Behavior.GazeStrengthBJ.png)               | `Gaze Strength During BJ` is an alternative maximum torque that is applied during blowjobs (the person's throat is penetrated).                                    |
+| ![BL71.PM.Gaze.Behavior.GazeAngle.png](images/BL71.PM.Gaze.Behavior.GazeAngle.png)                         | `Gaze Angle` is the maximum angle (in degrees) that the head can turn to look at targets. Targets that would require the head to turn more would not be looked at. |
+| ![BL71.PM.Gaze.Behavior.TouchReactionsEnabled.png](images/BL71.PM.Gaze.Behavior.TouchReactionsEnabled.png) | `Touch Reactions Enabled` if set, the person will look at the location where they are touched.                                                                     |
+| ![BL71.PM.Gaze.Behavior.AutoSwitchTarget.png](images/BL71.PM.Gaze.Behavior.AutoSwitchTarget.png)           | `Auto Switch Target` if set, the person will automatically select a new target too look at when the timer expires on the previous object.                          |
+| ![BL71.PM.Gaze.Behavior.SelectRandomTarget.png](images/BL71.PM.Gaze.Behavior.SelectRandomTarget.png)       | `Select Random Target` makes the person select a new target to look at immediately.                                                                                |
+| ![BL71.PM.Gaze.Behavior.FocusNow.png](images/BL71.PM.Gaze.Behavior.FocusNow.png)                           | `Focus Now` makes the person look at the `Focus Target`. If no `Focus Target` is selected, the user will be prompted to select one.                                |
 
 ### Gaze Targets
 
