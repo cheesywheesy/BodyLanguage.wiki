@@ -1,7 +1,7 @@
 # Overview
 Added in BodyLanguage version 50.
 
-*Important Note* Please use only one ins tance of PoseMe per scene!! Keep the ones in other BL instances untouched!
+*Important Note* Please use only one instance of PoseMe per scene!! Keep the ones in other BL instances untouched!
 General pose features
 
 # Features
@@ -121,12 +121,51 @@ Gaze has sub-tabs to customize its behavior and performance:
 | ![BL71.PM.Gaze.Behavior.FocusNow.png](images/BL71.PM.Gaze.Behavior.FocusNow.png)                           | `Focus Now` makes the person look at the `Focus Target`. If no `Focus Target` is selected, the user will be prompted to select one.                                |
 
 ### Gaze Targets
+The `Targets` sub-tab allows the user to manually add targets for the person to look at.
 
 | Setting / Button                                                                                   | Description         |
 |----------------------------------------------------------------------------------------------------|---------------------|
 | ![BL71.PM.Gaze.Targets.AddObject.png](images/BL71.PM.Gaze.Targets.AddObject.png)                   | Add Object          |
 | ![BL71.PM.Gaze.Targets.Environment.png](images/BL71.PM.Gaze.Targets.Environment.png)               | Environment         |
 | ![BL71.PM.Gaze.Targets.EnvironmentEnabled.png](images/BL71.PM.Gaze.Targets.EnvironmentEnabled.png) | Environment Enabled |
+
+### Gaze Interests
+The `Interests` sub-tab allows the user to customize the level of interest the person shows in other
+characters, and where they should look.
+
+![BL71.PM.Gaze.Interests.png](images/BL71.PM.Gaze.Interests.png)
+
+The options are:
+
+| Setting / Button                                                                                 | Description              |
+|--------------------------------------------------------------------------------------------------|--------------------------|
+| ![BL71.PM.Gaze.Interests.Atom.png](images/BL71.PM.Gaze.Interests.Atom.png)                       | Atom Selector            |
+| ![BL71.PM.Gaze.Interests.Interest.png](images/BL71.PM.Gaze.Interests.Interest.png)               | Interest level           |
+| ![BL71.PM.Gaze.Interests.lHandInterest.png](images/BL71.PM.Gaze.Interests.lHandInterest.png)     | Interest in left hand    |
+| ![BL71.PM.Gaze.Interests.rHandInterest.png](images/BL71.PM.Gaze.Interests.rHandInterest.png)     | Interest in right hand   |
+| ![BL71.PM.Gaze.Interests.lBreastInterest.png](images/BL71.PM.Gaze.Interests.lBreastInterest.png) | Interest in left breast  |
+| ![BL71.PM.Gaze.Interests.rBreastInterest.png](images/BL71.PM.Gaze.Interests.rBreastInterest.png) | Interest in right breast |
+| ![BL71.PM.Gaze.Interests.lAssInterest.png](images/BL71.PM.Gaze.Interests.lAssInterest.png)       | Interest in left ass     |
+| ![BL71.PM.Gaze.Interests.rAssInterest.png](images/BL71.PM.Gaze.Interests.rAssInterest.png)       | Interest in right ass    |
+| ![BL71.PM.Gaze.Interests.PenisInterest.png](images/BL71.PM.Gaze.Interests.PenisInterest.png)     | Interest in penis        |
+| ![BL71.PM.Gaze.Interests.PelvisInterest.png](images/BL71.PM.Gaze.Interests.PelvisInterest.png)   | Interest in pelvis       |
+| ![BL71.PM.Gaze.Interests.FaceInterest.png](images/BL71.PM.Gaze.Interests.FaceInterest.png)       | Interest in face         |
+
+### Gaze Clients
+![BL71.PM.Gaze.Clients.png](images/BL71.PM.Gaze.Clients.png)
+
+### Gaze Performance
+The `Performance` sub-tab allows the user to enable or disable features that cost performance. 
+
+![BL71.PM.Gaze.Performance.png](images/BL71.PM.Gaze.Performance.png)
+
+The options are
+
+| Setting / Button                                                                                           | Description           |
+|------------------------------------------------------------------------------------------------------------|-----------------------|
+| ![BL71.PM.Gaze.Performance.UseMirrors.png](images/BL71.PM.Gaze.Performance.UseMirrors.png)                 | `Use Mirrors`         |
+| ![BL71.PM.Gaze.Performance.TargetOcclusion.png](images/BL71.PM.Gaze.Performance.TargetOcclusion.png)       | `Target Occlusion`    |
+| ![BL71.PM.Gaze.Performance.SubTargetOcclusion.png](images/BL71.PM.Gaze.Performance.SubTargetOcclusion.png) | `SubTarget Occlusion` |
 
 ## Levels Tab
 ![BL70.PM.Levels.png](images/BL70.PM.Levels.png)
