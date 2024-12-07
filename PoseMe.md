@@ -39,7 +39,7 @@ The grid dynamically adjusts to your window dimensions.
 -->
 
 ## Cameras
-Each Camera is represents a point of view in a [Pose](#Poses). Each Pose has at least one Camera, but may have more. If the Pose has multiple Cameras, the user can switch between them without affecting the Pose or interrupting the actions.
+Each Camera represents a point of view in a [Pose](#Poses). Each Pose has at least one Camera, but may have more. If the Pose has multiple Cameras, the user can switch between them without affecting the Pose or interrupting the actions.
 
 Each Camera has an order that determines which Camera is next when the user cycles among available camera.
 
@@ -58,7 +58,7 @@ This feature drives eye and head movement by forces. It does not affect the head
 
 Gaze can be enabled for any character in the scene.
 
-You can add as many custom targets as you want (native objects and CUAs). The saccades is "natural" and will focus on actual vertices of the meshes inside.
+You can add as many custom targets as you want (native objects and CUAs). The saccades are "natural" and will focus on actual vertices of the meshes inside.
 
 There's a dedicated environment slot. Specific random objects inside the environment will be targeted (and then some vertices within).
 
