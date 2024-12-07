@@ -2,6 +2,8 @@
 * [Welcome](https://github.com/cheesywheesy/BodyLanguage/wiki)
 * [Getting started](https://github.com/cheesywheesy/BodyLanguage/wiki/Getting-started)
 * [Common Concepts](https://github.com/cheesywheesy/BodyLanguage/wiki/Common-Concepts)
+* [FAQ](https://github.com/cheesywheesy/BodyLanguage/wiki/FAQ)
+* [Troubleshooting](https://github.com/cheesywheesy/BodyLanguage/wiki/Troubleshooting)
 
 ## PoseMe
 * [Overview](https://github.com/cheesywheesy/BodyLanguage/wiki/PoseMe#overview)
