@@ -48,8 +48,12 @@ The user can select the transition mode to use when cycling Cameras.
 ## Triggers
 The triggers are stored within the pose if you export it. Make sure you have the dependencies ready while loading it. It won't throw an error though if you haven't, so no need to create triggering and non triggering poses separately.
 
+<!-- 
+To-be documented:
 - Idles
 - Story
+- Misc Movements
+-->
 
 ## Gaze
 Gaze was added in BodyLanguage version 61.
