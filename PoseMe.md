@@ -72,34 +72,11 @@ User can choose a specific target and call an action to focus on this target now
 
 Changes in Gaze configurations are saved to the Pose immediately when they are made.
 
-# User Interface
-This section shows the user interface and how the user can use it to interact with the above features at a nut-and-bolt level.
-
-At the top of the PoseMe UI, you will see a row of tabs showing available PoseMe functions.
-Click on each one to reveal the UI relevant to each one.
-As BodyLanguage gets updated, the number and layout of these tabs can change.
-
-| ![BL70.PM.Tabs.png](images/BL70.PM.Tabs.png)        |
-|-----------------------------------------------------|
-| *Tabs showing functions in BodyLanguage version 70* |
-
-## Pose Tab
-![BL70.PM.Pose.png](images/BL70.PM.Pose.png)
-
-## Dialogs Tab
-![BL70.PM.Dialogs.png](images/BL70.PM.Dialogs.png)
-
-## Actions Tab
-![BL70.PM.Actions.png](images/BL70.PM.Actions.png)
-
-## Movement Tab
-![BL70.PM.Movement.png](images/BL70.PM.Movement.png)
-
-## Gaze Tab
+### Gaze UI
 Gaze has sub-tabs to customize its behavior and performance:
 ![BL71.PM.Gaze.Tabs.png](images/BL71.PM.Gaze.Tabs.png)
 
-### Gaze Behavior
+#### Gaze Behavior UI
 The `Behavior` sub-tab allows the user to customize how, and how long, the person turns to look at target.
 The UI for this tab looks like this:
 
@@ -129,7 +106,7 @@ The options in this sub-tab are:
 | ![BL71.PM.Gaze.Behavior.SelectRandomTarget.png](images/BL71.PM.Gaze.Behavior.SelectRandomTarget.png)       | `Select Random Target` makes the person select a new target to look at immediately.                                                                                                            |
 | ![BL71.PM.Gaze.Behavior.FocusNow.png](images/BL71.PM.Gaze.Behavior.FocusNow.png)                           | `Focus Now` makes the person look at the `Focus Target`. If no `Focus Target` is selected, the user will be prompted to select one.                                                            |
 
-### Gaze Targets
+#### Gaze Targets UI
 The `Targets` sub-tab allows the user to manually add targets for the person to look at.
 
 | Setting / Button                                                                                   | Description                                                                                                                                     |
@@ -138,7 +115,7 @@ The `Targets` sub-tab allows the user to manually add targets for the person to 
 | ![BL71.PM.Gaze.Targets.Environment.png](images/BL71.PM.Gaze.Targets.Environment.png)               | `Environment` allows user to choose a CUA object to act as environment. Environment objects are gaze targets with a lower interest level (0.3). |
 | ![BL71.PM.Gaze.Targets.EnvironmentEnabled.png](images/BL71.PM.Gaze.Targets.EnvironmentEnabled.png) | `Environment Enabled` if set, the object selected as the environment can be looked at.                                                          |
 
-### Gaze Interests
+#### Gaze Interests UI
 The `Interests` sub-tab allows the user to customize the level of interest the person shows in other
 characters, and where they should look.
 
@@ -160,11 +137,11 @@ The options are:
 | ![BL71.PM.Gaze.Interests.PelvisInterest.png](images/BL71.PM.Gaze.Interests.PelvisInterest.png)   | Interest in pelvis       |
 | ![BL71.PM.Gaze.Interests.FaceInterest.png](images/BL71.PM.Gaze.Interests.FaceInterest.png)       | Interest in face         |
 
-### Gaze Clients
+#### Gaze Clients UI
 ![BL71.PM.Gaze.Clients.png](images/BL71.PM.Gaze.Clients.png)
 
-### Gaze Performance
-The `Performance` sub-tab allows the user to enable or disable features that cost performance. 
+#### Gaze Performance UI
+The `Performance` sub-tab allows the user to enable or disable features that cost performance.
 
 ![BL71.PM.Gaze.Performance.png](images/BL71.PM.Gaze.Performance.png)
 
@@ -175,6 +152,30 @@ The options are
 | ![BL71.PM.Gaze.Performance.UseMirrors.png](images/BL71.PM.Gaze.Performance.UseMirrors.png)                 | `Use Mirrors`         |
 | ![BL71.PM.Gaze.Performance.TargetOcclusion.png](images/BL71.PM.Gaze.Performance.TargetOcclusion.png)       | `Target Occlusion`    |
 | ![BL71.PM.Gaze.Performance.SubTargetOcclusion.png](images/BL71.PM.Gaze.Performance.SubTargetOcclusion.png) | `SubTarget Occlusion` |
+
+
+# User Interface
+This section shows the user interface and how the user can use it to interact with the above features at a nut-and-bolt level.
+
+At the top of the PoseMe UI, you will see a row of tabs showing available PoseMe functions.
+Click on each one to reveal the UI relevant to each one.
+As BodyLanguage gets updated, the number and layout of these tabs can change.
+
+| ![BL70.PM.Tabs.png](images/BL70.PM.Tabs.png)        |
+|-----------------------------------------------------|
+| *Tabs showing functions in BodyLanguage version 70* |
+
+## Pose Tab
+![BL70.PM.Pose.png](images/BL70.PM.Pose.png)
+
+## Dialogs Tab
+![BL70.PM.Dialogs.png](images/BL70.PM.Dialogs.png)
+
+## Actions Tab
+![BL70.PM.Actions.png](images/BL70.PM.Actions.png)
+
+## Movement Tab
+![BL70.PM.Movement.png](images/BL70.PM.Movement.png)
 
 ## Levels Tab
 ![BL70.PM.Levels.png](images/BL70.PM.Levels.png)
