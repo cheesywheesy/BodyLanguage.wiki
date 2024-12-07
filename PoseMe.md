@@ -247,15 +247,3 @@ So yeah, either add a new TL animation before setting up a new BL pose and trigg
 While playing or BL posing the toggle needs to be on.
 
 If you want to add an animation to a pose set it up in timeline first while already in that pose, then uncheck the toggle and animate. When done check the toggle.
-
-# Controls & Hotkeys
-This section contains a reference for hotkeys and implicit controls.
-
-* Right-Ctrl + P: Add a new pose
-* Right-Ctrl + I: Update the current pose
-* Shift Click on the "Move Pose" button: Moves the pose in the pose order by steps of ten.
-
-When clicking on the camera buttons (default settings):
-* Middle mouse button always (re)applies the pose without changing the camera.
-* Left mouse button translates to the next angle without reapplying the pose (when clicking the same button).
-* Right mouse button will select the previous angle.

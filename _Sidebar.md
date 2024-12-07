@@ -2,6 +2,7 @@
 * [Welcome](https://github.com/cheesywheesy/BodyLanguage/wiki)
 * [Getting started](https://github.com/cheesywheesy/BodyLanguage/wiki/Getting-started)
 * [Common Concepts](https://github.com/cheesywheesy/BodyLanguage/wiki/Common-Concepts)
+* [Controls & Hotkeys](https://github.com/cheesywheesy/BodyLanguage/wiki/Hotkeys)
 * [FAQ](https://github.com/cheesywheesy/BodyLanguage/wiki/FAQ)
 * [Troubleshooting](https://github.com/cheesywheesy/BodyLanguage/wiki/Troubleshooting)
 
@@ -10,7 +11,6 @@
 * [Features](https://github.com/cheesywheesy/BodyLanguage/wiki/PoseMe#features)
 * [User Interface](https://github.com/cheesywheesy/BodyLanguage/wiki/PoseMe#user-interface)
 * [Recipes](https://github.com/cheesywheesy/BodyLanguage/wiki/PoseMe#recipes)
-* [Hotkeys](https://github.com/cheesywheesy/BodyLanguage/wiki/PoseMe#controls--hotkeys)
 
 ## FillMeUp
 * [Overview](https://github.com/cheesywheesy/BodyLanguage/wiki/FillMeUp#overview)
