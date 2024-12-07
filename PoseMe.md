@@ -132,11 +132,11 @@ The options in this sub-tab are:
 ### Gaze Targets
 The `Targets` sub-tab allows the user to manually add targets for the person to look at.
 
-| Setting / Button                                                                                   | Description         |
-|----------------------------------------------------------------------------------------------------|---------------------|
-| ![BL71.PM.Gaze.Targets.AddObject.png](images/BL71.PM.Gaze.Targets.AddObject.png)                   | Add Object          |
-| ![BL71.PM.Gaze.Targets.Environment.png](images/BL71.PM.Gaze.Targets.Environment.png)               | Environment         |
-| ![BL71.PM.Gaze.Targets.EnvironmentEnabled.png](images/BL71.PM.Gaze.Targets.EnvironmentEnabled.png) | Environment Enabled |
+| Setting / Button                                                                                   | Description                                                                                                                                     |
+|----------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
+| ![BL71.PM.Gaze.Targets.AddObject.png](images/BL71.PM.Gaze.Targets.AddObject.png)                   | `Add Object` adds on objects to use as a gaze target.                                                                                           |
+| ![BL71.PM.Gaze.Targets.Environment.png](images/BL71.PM.Gaze.Targets.Environment.png)               | `Environment` allows user to choose a CUA object to act as environment. Environment objects are gaze targets with a lower interest level (0.3). |
+| ![BL71.PM.Gaze.Targets.EnvironmentEnabled.png](images/BL71.PM.Gaze.Targets.EnvironmentEnabled.png) | `Environment Enabled` if set, the object selected as the environment can be looked at.                                                          |
 
 ### Gaze Interests
 The `Interests` sub-tab allows the user to customize the level of interest the person shows in other
