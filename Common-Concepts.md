@@ -3,16 +3,6 @@ This page addresses and explains common concepts encountered in various modules 
 
 Concepts specific to a single module will be documented in that module instead of here. However, there may be backlinks from here for the sake of easy reference.
 
-In the interest of mental organization, the concepts are divided into a number of categories. At the moment, the categories are:
-* Physics: Concerns how physical entities work and interact in VaM. The concepts covered under this category are:
-    * Force and Torque
-    * Quickness
-    * Period
-* Statistical: Deals with how values are generated, and how likely certain values are to occur. The concepts under this category are:
-    * Mean and Delta
-    * Normal distribution 
-    * One-sided distribution
-
 # Mesh & Control Rig
 
 VaM Atoms, including `Person` atoms, are made of two distinct parts: The Atom Control and The Physics Object.
@@ -33,8 +23,7 @@ You can read more about it in the VaM Wiki at [Atom Physics Control](https://hub
 
 BodyLanguage Forces and Torques generally only apply to parts of the `Mesh Rig`. The `Control Rig` is generally not affected by BodyLanguage.
 
-# Physics Concepts
-## Force and Torque
+# Force and Torque
 A Force applies movement in a straight line to a physics object. A Torque applies a rotation or twisting motion around an axis.
 
 ## Quickness
@@ -48,8 +37,6 @@ In BL you should not only increase the amplitude, but also the quickness. This d
 
 Period is the time that is needed to fulfill a full cycle and quickness manages how quickly the force builds up in one direction. If period is low (high frequency) and quickness is low there will be just a tiny wiggle. If the quickness is high it will be a furious fucking.
 If period is high (low frequency) there can be either huge strokes (high quickness) or slow fucking (low quickness).
-
-# Statistics Concepts
 
 # Mean, Delta & Distribution
 Distribution sharpness makes the bell curve more narrow. In other words, it makes the values closer to the mean more likely, and makes values far away from the mean (extreme values) less likely to occur.
