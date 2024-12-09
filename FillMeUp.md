@@ -24,11 +24,72 @@ Those are as follows:
 ## Body Area Configs
 The third row is the different things that is configurable for each area. Read on for more details.
 
-![image](https://github.com/cheesywheesy/BodyLanguage/assets/111362056/362dac09-9e59-44c4-aca4-267c6fec0e61)
-
 ### Triggers & Info
 
-![image](https://github.com/cheesywheesy/BodyLanguage/assets/111362056/1fb72334-1843-46dc-ba04-b3d96ce866a2)
+`Triggers * Info` sub-tab UI will have different settings and buttons depending on which `Fuckable` is selected.
+
+For Anus and Throat:
+![BL71.FMU.AnusThroat.TriggersInfo.png](images/BL71.FMU.AnusThroat.TriggersInfo.png)
+
+For Vagina:
+![BL71.FMU.Vagina.TriggersInfo.png](images/BL71.FMU.Vagina.TriggersInfo.png)
+
+For Left Hand, Right Hand, and Cleavage:
+![BL71.FMU.HandCleavage.TriggersInfo.png](images/BL71.FMU.HandCleavage.TriggersInfo.png)
+
+All available settings and buttons are documented in the following table.
+
+| Setting / Button                                                                                                                       | Description                                                 |
+|----------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------|
+| ![BL71.FMU.All.TriggersInfo.DepthTriggers.png](images/BL71.FMU.All.TriggersInfo.DepthTriggers.png)                                     | `Depth Triggers`                                            |
+| ![BL71.FMU.All.TriggersInfo.Depth.png](images/BL71.FMU.All.TriggersInfo.Depth.png)                                                     | `Depth`                                                     |
+| ![BL71.FMU.All.TriggersInfo.SpeedTriggers.png](images/BL71.FMU.All.TriggersInfo.SpeedTriggers.png)                                     | `Speed Triggers`                                            |
+| ![BL71.FMU.All.TriggersInfo.Speed.png](images/BL71.FMU.All.TriggersInfo.Speed.png)                                                     | `Speed`                                                     |
+| ![BL71.FMU.All.TriggersInfo.InfoPanel.png](images/BL71.FMU.All.TriggersInfo.InfoPanel.png)                                             | `Info Panel`                                                |
+| ![BL71.FMU.AnusThroat.TriggersInfo.StretchTriggers.png](images/BL71.FMU.AnusThroat.TriggersInfo.StretchTriggers.png)                   | `Stretch Triggers` (only for Anus and Throat)               |
+| ![BL71.FMU.AnusThroat.TriggersInfo.Stretch.png](images/BL71.FMU.AnusThroat.TriggersInfo.Stretch.png)                                   | `Stretch` (only for Anus and Throat)                        |
+| ![BL71.FMU.AnusThroat.TriggersInfo.RelaxationTriggers.png](images/BL71.FMU.AnusThroat.TriggersInfo.RelaxationTriggers.png)             | `Relaxation Triggers` (only for Anus and Throat)            |
+| ![BL71.FMU.AnusThroat.TriggersInfo.Relaxation.png](images/BL71.FMU.AnusThroat.TriggersInfo.Relaxation.png)                             | `Relaxation` (only for Anus and Throat)                     |
+| ![BL71.FMU.AnusVaginaThroat.TriggersInfo.OnProximityEnter.png](images/BL71.FMU.AnusVaginaThroat.TriggersInfo.OnProximityEnter.png)     | `On Proximity Enter` (only for Anus, Vagina, and Throat)    |
+| ![BL71.FMU.AnusVaginaThroat.TriggersInfo.OnProximityExit.png](images/BL71.FMU.AnusVaginaThroat.TriggersInfo.OnProximityExit.png)       | `On Proximity Exit` (only for Anus, Vagina, and Throat)     |
+| ![BL71.FMU.AnusVaginaThroat.TriggersInfo.AutoTogglePenisTip.png](images/BL71.FMU.AnusVaginaThroat.TriggersInfo.AutoTogglePenisTip.png) | `Auto toggle Penis Tip` (only for Anus, Vagina, and Throat) |
+
+### Forces
+
+The `Forces` sub-tab UI has different settings and buttons depending on which `Fuckable` is selected
+
+For Anus:
+![BL71.FMU.Anus.Forces.png](images/BL71.FMU.Anus.Forces.png)
+
+For Vagina:
+![BL71.FMU.Vagina.Forces.png](images/BL71.FMU.Vagina.Forces.png)
+
+For Throat:
+![BL71.FMU.Throat.Forces.png](images/BL71.FMU.Throat.Forces.png)
+
+For Left Hand:
+![BL71.FMU.lHand.Forces.png](images/BL71.FMU.lHand.Forces.png)
+
+For Right Hand:
+![BL71.FMU.rHand.Forces.png](images/BL71.FMU.rHand.Forces.png)
+
+For Cleavage
+![BL71.FMU.Cleavage.Forces.png](images/BL71.FMU.Cleavage.Forces.png)
+
+| Setting / Button                                                                                                                     | Description                 |
+|--------------------------------------------------------------------------------------------------------------------------------------|-----------------------------|
+| ![BL71.FMU.AnusVaginaThroat.Forces.ConfigureMagnet.png](images/BL71.FMU.AnusVaginaThroat.Forces.ConfigureMagnet.png)                 | `Configure Magnet`          |
+| ![BL71.FMU.AnusVaginaThroat.Forces.CorrectiveTorqueEnabled.png](images/BL71.FMU.AnusVaginaThroat.Forces.CorrectiveTorqueEnabled.png) | `Corrective Torque Enabled` |
+| ![BL71.FMU.AnusVaginaThroat.Forces.CorrectiveYawScale.png](images/BL71.FMU.AnusVaginaThroat.Forces.CorrectiveYawScale.png)           | `Corrective Yaw Scale`      |
+| ![BL71.FMU.AnusVaginaThroat.Forces.CorrectivePitchScale.png](images/BL71.FMU.AnusVaginaThroat.Forces.CorrectivePitchScale.png)       | `Corrective Pitch Scale`    |
+| ![BL71.FMU.Anus.Forces.AnusThrustEnabled.png](images/BL71.FMU.Anus.Forces.AnusThrustEnabled.png)                                     | `Anus Thrust Enabled`       |
+| ![BL71.FMU.Anus.Forces.AnusMaleThrustEnabled.png](images/BL71.FMU.Anus.Forces.AnusMaleThrustEnabled.png)                             | `Anus Male Thrust Enabled`  |
+| ![BL71.FMU.All.Forces.PreventPullout.png](images/BL71.FMU.All.Forces.PreventPullout.png)                                             | `Prevent Pullout`           |
+| ![BL71.FMU.All.Forces.Magnetic.png](images/BL71.FMU.All.Forces.Magnetic.png)                                                         | `Magnetic`                  |
+| ![BL71.FMU.All.Forces.ConfigureThrust.png](images/BL71.FMU.All.Forces.ConfigureThrust.png)                                           | `Configure Thrust`          |
+| ![BL71.FMU.All.Forces.ConfigureMaleThrust.png](images/BL71.FMU.All.Forces.ConfigureMaleThrust.png)                                   | `Configure Male Thrust`     |
+
+![image](https://github.com/cheesywheesy/BodyLanguage/assets/111362056/362dac09-9e59-44c4-aca4-267c6fec0e61)
 
 ### Settings
 
@@ -37,12 +98,6 @@ The third row is the different things that is configurable for each area. Read o
 ### Bulge
 
 ![image](https://github.com/cheesywheesy/BodyLanguage/assets/111362056/cd7f3d12-e154-4dcd-9bd7-c301696ea49d)
-
-### Forces
-
-This is where the magic happens
-
-![image](https://github.com/cheesywheesy/BodyLanguage/assets/111362056/66eb0950-6a92-4ee4-aacb-31375e98d724)
 
 ### Debug
 
