@@ -26,6 +26,16 @@ BodyLanguage Forces and Torques generally only apply to parts of the `Mesh Rig`.
 # Force and Torque
 A Force applies movement in a straight line to a physics object. A Torque applies a rotation or twisting motion around an axis.
 
+Forces and Torques in BodyLanguage are often *cyclical*, i.e. they are applied repeatedly in cycles. Each Force and Torque has the following properties:
+* `Amplitude`: How strong a force or torque  is.
+* `Quickness`: How quickly a force or torque builds up
+* `Period`: The time duration (in seconds) of a cycle. A countdown timer is started when each cycle begins. When it reaches zero, a new cycle starts, with a potentially different period.
+* `Period Ratio`: PeriodRatio divides the period into 2 halves (in and out). If it's let's say 0.75 the inward force will act 75% of the time, whereas the outward force will act only 25% of the total period time. This leads to a generally more inward position and the inward thrust is more pronounced than the outward one.
+
+<!--
+Period is the time that is needed to fulfill a full cycle and quickness manages how quickly the force builds up in one direction. If period is low (high frequency) and quickness is low there will be just a tiny wiggle. If the quickness is high it will be a furious fucking.
+If period is high (low frequency) there can be either huge strokes (high quickness) or slow fucking (low quickness).
+
 ## Quickness
 Well, that's kinda how physics work in general. If you have force acting on a body which rapidly changes direction it won't lead to much movement, because forcees lead to acceleration in the first place. And if the acceleration hasn't much time to act on the body cause the direction changes shortly after, there won't be much gain in speed.
 
@@ -33,10 +43,7 @@ This is even more so true in VaM, because forces build up "slowly". You can see 
 
 In BL you should not only increase the amplitude, but also the quickness. This determines how fast the forces build up and change direction. With high quickness you can have a high amplitude while having a low period (high frequency).
 
-## Period 
-
-Period is the time that is needed to fulfill a full cycle and quickness manages how quickly the force builds up in one direction. If period is low (high frequency) and quickness is low there will be just a tiny wiggle. If the quickness is high it will be a furious fucking.
-If period is high (low frequency) there can be either huge strokes (high quickness) or slow fucking (low quickness).
+-->
 
 # Mean, Delta & Distribution
 Distribution sharpness makes the bell curve more narrow. In other words, it makes the values closer to the mean more likely, and makes values far away from the mean (extreme values) less likely to occur.
@@ -45,9 +52,6 @@ The offset doesn't effect the distribution. It let's you apply a constant force 
 
 ## One-sided Distribution
 One-sided simply cuts one side of the curve and adds it to the other side. Normally, if mean is 10 and delta is 3, you can have values from 7 to 13. If you tick one-sided only values from 10 to 13 are possible. If delta was -3 only values from 7 to 10. Sometimes you want either the min or the max to be the most likely, not the value in the middle. That's what this is for.
-
-## Period Ratio
-PeriodRatio divides the period into 2 halves (in and out). If it's let's say 0.75 the inward force will act 75% of the time, whereas the outward force will act only 25% of the total period time. This leads to a generally more inward position and the inward thrust is more pronounced than the outward one.
 
 # References
 * [Person Atom Basics](https://hub.virtamate.com/wiki/person_atom_basics/)
