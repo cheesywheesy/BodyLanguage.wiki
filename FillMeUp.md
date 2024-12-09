@@ -122,7 +122,10 @@ I was told that some morphs like body scale misaligned them.
 With this you are able to make them fit again.
 See the picture below for a reference how they're supposed to be aligned.
 
-![BL17.FMU_Triggers1.png](images/BL17.FMU_EnterTriggers1.png)
+<details>
+    <summary>NSFW Screenshot (<i>click to expand</i>)</summary>
+    <img alt="Enter Triggers in BodyLanguage v17" src="images/BL17.FMU_EnterTriggers1.png"/>
+</details>
 
 # Usage Tips
 
