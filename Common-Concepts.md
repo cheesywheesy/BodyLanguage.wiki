@@ -27,10 +27,22 @@ BodyLanguage Forces and Torques generally only apply to parts of the `Mesh Rig`.
 A Force applies movement in a straight line to a physics object. A Torque applies a rotation or twisting motion around an axis.
 
 Forces and Torques in BodyLanguage are often *cyclical*, i.e. they are applied repeatedly in cycles. Each Force and Torque has the following properties:
-* `Amplitude`: How strong a force or torque  is.
-* `Quickness`: How quickly a force or torque builds up
-* `Period`: The time duration (in seconds) of a cycle. A countdown timer is started when each cycle begins. When it reaches zero, a new cycle starts, with a potentially different period.
-* `Period Ratio`: PeriodRatio divides the period into 2 halves (in and out). If it's let's say 0.75 the inward force will act 75% of the time, whereas the outward force will act only 25% of the total period time. This leads to a generally more inward position and the inward thrust is more pronounced than the outward one.
+* `Amplitude`: The desired strength of a Force (measured in `Newtons`) or Torque (measured in `Newton-meters`). 
+* `Quickness`: How quickly (in fraction of `Period`) the actual force or torque applied on the physics object builds up to the desired `Amplitude`.
+  * At `Quickness = 1`, the actual force or torque reaches the `Amplitude` value at the end of the `Period` duration,
+  * At `Quickness = 2`, it reaches `Amplitude` value at half of the `Period` duration,
+  * At `Quickness = 3`, it reaches `Amplitude` value at $1/3$ of the `Period` duration, and so on.
+* `Period`: The time duration (measured in `seconds`) of a cycle. The actual force or torque will move closer to the 
+`Amplitude` value over the course of the `Period` duration, so with the same value of `Quickness`, a shorter `Period` 
+means the force or torque reaches the `Amplitude` more quickly.
+* `Period Ratio`: The `Period` duration is divided the period into 2 phases ("in" and "out"). `PeriodRatio` is the duration
+of the first phase (i.e. "going in" phase) divided by the entire `Period` duration. For example:
+  * At `Period Ratio = 0.75`, the inward force will act 75% of the time; the outward force will act 25% of the total `Period` duration. This leads to a generally more inward position and the inward thrust is more pronounced than the outward one.
+
+<!--
+  A countdown timer is started when each cycle begins.
+  When the timer reaches zero, a new cycle starts, with a potentially different `Period`.
+-->
 
 <!--
 Period is the time that is needed to fulfill a full cycle and quickness manages how quickly the force builds up in one direction. If period is low (high frequency) and quickness is low there will be just a tiny wiggle. If the quickness is high it will be a furious fucking.
