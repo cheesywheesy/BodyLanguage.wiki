@@ -173,7 +173,38 @@ As BodyLanguage gets updated, the number and layout of these tabs can change.
 | *Tabs showing functions in BodyLanguage version 70* |
 
 ## Pose Tab
+The `Pose` Tab is the engine for BodyLanguage. Many settings in the other BodyLanguage plugins are saved when a pose is saved.
+
+Saved poses are stored as a list. Each pose can have its own list of multiple cams.
+
 ![BL70.PM.Pose.png](images/BL70.PM.Pose.png)
+
+| Setting / Button                                                                                 | Description              |
+|--------------------------------------------------------------------------------------------------|--------------------------|
+| `Pose`              | Drop down list which selects a pose                        |
+| `Cam`               | Drop down list which selects the cam for the current pose  |
+| `Add Pose`          | Saves the current pose as a new pose                       |
+| `Add Cam`           | Saves the current cam position for the current pose as a new cam      |
+| `Update Pose`       | Overwrites the current pose                                |
+| `Update Cam`        | Overwrites the current cam position for the current pose        |
+| `Move Pose Up`      | Moves the pose up (earlier) in the pose list sequence      |
+| `Move Pose Down`    | Moves the pose down (later) in the pose list sequence              |
+| `Move Cam Up`       | Moves the cam up (earlier) in the cam list sequence of the current pose     |
+| `Move Cam Down`     | Moves the can down (later) in the cam list sequence of the current pose     |
+| `Delete Pose`       | Deletes the current pose             |
+| `Delete Cam`        | Deletes the current cam of the current pose            |
+| `Restore Root`      | Checkbox which indicates if the root (position and rotation in world space) of the pose should be restored when selecting the pose. |
+| `Save Pose to Library`      | Saves the current pose's PoseMe settings to your local files. Allows import to another scene |
+| `Import Pose from Library`      | Import a PoseMe pose settings to your scene. Note that atom names must match imported Pose's names during import|
+| `Configure Idles` | Open the `Idles` sub-tab |
+|`Apply Idles (Global)` | Checkbox which toggles on/off all idle behaviour across all poses. |
+|`Apply Idles (This Pose)` | Checkbox which toggles on/off idle behaviour for the current pose. |
+|`Store actors:` | Information box noting which atoms are being controlled by BodyLanguage for the current pose |
+| List of atoms | List of checkboxes and names of atoms to include when saving the current pose |
+| Preview photo | Preview thumbnail of the current cam of the current pose |
+| Restore last deleted/updated pose | (To be clarified) |
+
+
 
 ## Dialogs Tab
 ![BL70.PM.Dialogs.png](images/BL70.PM.Dialogs.png)
