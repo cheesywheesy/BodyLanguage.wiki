@@ -32,7 +32,10 @@ but feel free to use the manual approach instead if you want to exclude CheesyPl
    - If you use `CheesyPluginSuite`, this is done for you automatically.
    - If you want to use [[WatchMe]], you also need `FocusOnMe` as a session plugin. This is also done for you if you use `CheesyPluginSuite`.
 3. Pose the characters using your methods of choice.
-4. Add a pose in [[PoseMe]]
+4. Add a pose in [[PoseMe]]:
+   1. Go to the female atom's Plugins menu.
+   2. Click "Open Custom UI..." button for CheesyFX.PoseMe. This should open to the default 'Pose' submenu.
+   3. Click 'Add Pose'. Under default settings, this should create a thumbnail in the top right of your screen. Selecting that thumbnail will load that pose. Additionally, your characters should start to behave 'automatically': thrusting, idling, etc.
 5. Repeat steps 3 and 4.
 
 

@@ -35,6 +35,8 @@ Forces and Torques in BodyLanguage are often *cyclical*, i.e. they are applied r
 * `Period`: The time duration (measured in `seconds`) of a cycle. The actual force or torque will move closer to the 
 `Amplitude` value over the course of the `Period` duration, so with the same value of `Quickness`, a shorter `Period` 
 means the force or torque reaches the `Amplitude` more quickly.
+  * It's worth noting that with a small enough quickness (values < 1), the `Amplitide` value may not be reached within a cycle.
+  * Conversely, a high `Quickness` value may mean that the applied force stays mostly consistently at the `Amplitude` value.
 * `Period Ratio`: The `Period` duration is divided the period into 2 phases ("in" and "out"). `PeriodRatio` is the duration
 of the first phase (i.e. "going in" phase) divided by the entire `Period` duration. For example:
   * At `Period Ratio = 0.75`, the inward force will act 75% of the time; the outward force will act 25% of the total `Period` duration. This leads to a generally more inward position and the inward thrust is more pronounced than the outward one.
