@@ -4,7 +4,7 @@ This is not intended to run alongside with VAMMoan or other bulgers for the bell
 
 BodyLanguage consists of the following modules (in order of more to less important to learn):
 * [[PoseMe]]: Manages posing, dialogs, idle actions, and other things
-* [[FillMeUp]]: Automates thrusting
+* [[FillMeUp]]: Automates thrusting and provides penetration triggers like depth and speed
 * [[ReadMyLips]]: Drives expressions in reaction to stimulation.
 * [[TouchMe]]: Drives sounds and physical reactions to stimulation
 * [[WatchMe]]: Increases stimulation in body parts watched by player
