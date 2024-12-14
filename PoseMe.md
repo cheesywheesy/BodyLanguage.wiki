@@ -41,6 +41,9 @@ The grid dynamically adjusts to your window dimensions.
 ## Cameras
 Each Camera represents a point of view in a [Pose](#Poses). Each Pose has at least one Camera, but may have more. If the Pose has multiple Cameras, the user can switch between them without affecting the Pose or interrupting the actions.
 
+> [!NOTE]
+> If you have a timeline clip selected, each Cam needs to reference the same clip for smooth transitions without interrupting the animation
+
 Each Camera has an order that determines which Camera is next when the user cycles among available camera.
 
 The user can select the transition mode to use when cycling Cameras.
