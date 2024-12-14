@@ -63,9 +63,9 @@ Gaze was added in BodyLanguage version 61.
 
 This feature drives eye and head movement by forces. It does not affect the head controller, so the head can be manually controlled or animated (via Timeline, for example).
 
-Gaze can be enabled for any character in the scene.
+Gaze can be enabled for any character in the scene by enabling them in the Clients tab. If you have mutliple BodyLanguages in the scene, make sure that each person is only enabled in one of them.
 
-You can add as many custom targets as you want (native objects and CUAs). The saccades are "natural" and will focus on actual vertices of the meshes inside.
+Native targets are Persons and Toys. Those re automatically registered when added to the scene. You can add as many custom targets as you want (native objects and CUAs). The saccades are "natural" and will focus on actual vertices of the meshes inside.
 
 There's a dedicated environment slot. Specific random objects inside the environment will be targeted (and then some vertices within).
 
