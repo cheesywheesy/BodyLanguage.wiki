@@ -1,5 +1,7 @@
 import matplotlib.pyplot as plt
+import matplotlib.ticker as ticker
 import numpy as np
+from matplotlib import colors
 
 """
 Make plots of normal distribution using Monte Carlo simulation.
@@ -58,7 +60,13 @@ of the code it's intended to visualize so errors are easier to spot.
 RNG = np.random.default_rng()
 
 # Number of simulations rounds to run for Monte-Carlo
-SIMULATION_ROUNDS = 1000000
+SIMULATION_ROUNDS = 100000
+
+# Number of bins to use when plotting histogram.
+# Very large number of bins lead to each bin being a very small percentage,
+# which may not be as useful when explaining to users the likelihood of
+# value ranges. A middling value is chosen as a compromise.
+N_BINS = 32
 
 def gen_value(mean = 0, delta = 1, sharpness = 3, onesided = False, useNormalD = True):
     """
@@ -90,8 +98,28 @@ def gen_value(mean = 0, delta = 1, sharpness = 3, onesided = False, useNormalD =
 iter = (gen_value(mean=100, delta=30, sharpness=3, onesided=False, useNormalD=True) for _ in range(SIMULATION_ROUNDS)) 
 
 x = np.fromiter(iter, float, SIMULATION_ROUNDS)
+counts, bins = np.histogram(x, bins=N_BINS)
 
-counts, bins = np.histogram(x, bins=512)
-plt.stairs(counts, bins)
+# Create figure so we can customize its appearance
+fig, axs = plt.subplots(1, 1)
+
+# Normalize inputs by total number of samples
+# axs.stairs(counts/x.size, bins)
+# N is the count in each bin, bins is the lower-limit of the bin
+N, bins, patches = axs.hist(bins[:-1], bins, weights=counts/x.size)
+
+# We'll color code by height, but you could use any scalar
+fracs = N / N.max()
+
+# we need to normalize the data to 0..1 for the full range of the colormap
+norm = colors.Normalize(fracs.min(), fracs.max() * 1.3)
+
+# Now, we'll loop through our objects and set the color of each accordingly
+for thisfrac, thispatch in zip(fracs, patches):
+    color = plt.cm.viridis(norm(thisfrac))
+    thispatch.set_facecolor(color)
+
+# Format y-axis to display percentage
+axs.yaxis.set_major_formatter(ticker.PercentFormatter(xmax=1.0))
 
 plt.show() 
