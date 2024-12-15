@@ -95,31 +95,39 @@ def gen_value(mean = 0, delta = 1, sharpness = 3, onesided = False, useNormalD =
     
     return output
 
-iter = (gen_value(mean=100, delta=30, sharpness=3, onesided=False, useNormalD=True) for _ in range(SIMULATION_ROUNDS)) 
 
-x = np.fromiter(iter, float, SIMULATION_ROUNDS)
-counts, bins = np.histogram(x, bins=N_BINS)
+def plot_distribution(mean=0, delta=1, sharpness=3, onesided=False, normal=True):
+    """
+    Generate a plot of the distribution.
 
-# Create figure so we can customize its appearance
-fig, axs = plt.subplots(1, 1)
+    See: https://matplotlib.org/stable/gallery/statistics/hist.html
+    """
+    iter = (gen_value(mean, delta, sharpness, onesided, normal) for _ in
+            range(SIMULATION_ROUNDS))
+    x = np.fromiter(iter, float, SIMULATION_ROUNDS)
+    counts, bins = np.histogram(x, bins=N_BINS)
 
-# Normalize inputs by total number of samples
-# axs.stairs(counts/x.size, bins)
-# N is the count in each bin, bins is the lower-limit of the bin
-N, bins, patches = axs.hist(bins[:-1], bins, weights=counts/x.size)
+    # Create figure so we can customize its appearance
+    fig, axs = plt.subplots(1, 1)
 
-# We'll color code by height, but you could use any scalar
-fracs = N / N.max()
+    # Normalize inputs by total number of samples
+    # axs.stairs(counts/x.size, bins)
+    # N is the count in each bin, bins is the lower-limit of the bin
+    N, bins, patches = axs.hist(bins[:-1], bins, weights=counts / x.size)
 
-# we need to normalize the data to 0..1 for the full range of the colormap
-norm = colors.Normalize(fracs.min(), fracs.max() * 1.3)
+    # We'll color code by height, but you could use any scalar
+    fracs = N / N.max()
 
-# Now, we'll loop through our objects and set the color of each accordingly
-for thisfrac, thispatch in zip(fracs, patches):
-    color = plt.cm.viridis(norm(thisfrac))
-    thispatch.set_facecolor(color)
+    # we need to normalize the data to 0..1 for the full range of the colormap
+    norm = colors.Normalize(fracs.min(), fracs.max() * 1.3)
+    # Now, we'll loop through our objects and set the color of each accordingly
+    for thisfrac, thispatch in zip(fracs, patches):
+        color = plt.cm.viridis(norm(thisfrac))
+        thispatch.set_facecolor(color)
 
-# Format y-axis to display percentage
-axs.yaxis.set_major_formatter(ticker.PercentFormatter(xmax=1.0))
+    # Format y-axis to display percentage
+    axs.yaxis.set_major_formatter(ticker.PercentFormatter(xmax=1.0))
+    plt.show()
 
-plt.show() 
+
+plot_distribution(mean=100, delta=30, sharpness=3, onesided=False, normal=True)
