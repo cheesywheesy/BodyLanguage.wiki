@@ -1,7 +1,5 @@
-import numpy as np 
-import matplotlib.pyplot as plt 
-from scipy.stats import norm 
-import statistics 
+import matplotlib.pyplot as plt
+import numpy as np
 
 """
 Make plots of normal distribution using Monte Carlo simulation.
@@ -80,12 +78,12 @@ def gen_value(mean = 0, delta = 1, sharpness = 3, onesided = False, useNormalD =
     # Standard Normal Distribution
     std = u * np.sqrt(-2 * np.log(S) / S)
 
-    delta_abs = np.abs(delta);
-    sigma = delta_abs / sharpness;
-    output = np.clip(std * sigma + mean, mean - delta_abs, mean + delta_abs);
+    delta_abs = np.abs(delta)
+    sigma = delta_abs / sharpness
+    output = np.clip(std * sigma + mean, mean - delta_abs, mean + delta_abs)
     if onesided:
         # onesided distribution
-        output = np.sign(delta) * np.abs(output-mean) + mean;
+        output = np.sign(delta) * np.abs(output-mean) + mean
     
     return output
 
@@ -95,14 +93,5 @@ x = np.fromiter(iter, float, SIMULATION_ROUNDS)
 
 counts, bins = np.histogram(x, bins=512)
 plt.stairs(counts, bins)
-    
 
-# # Plot between -10 and 10 with .001 steps. 
-# x_axis = np.arange(-20, 20, 0.01) 
-  
-# # Calculating mean and standard deviation 
-# mean = statistics.mean(x_axis) 
-# sd = statistics.stdev(x_axis) 
-  
-# plt.plot(x_axis, norm.pdf(x_axis, mean, sd)) 
 plt.show() 
