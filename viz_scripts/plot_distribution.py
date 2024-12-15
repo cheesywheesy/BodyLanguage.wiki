@@ -126,7 +126,9 @@ def plot_distribution(mean=0, delta=1, sharpness=3, onesided=False, normal=True)
         thispatch.set_facecolor(color)
 
     # Format y-axis to display percentage
+    axs.set_ylabel('Probability')
     axs.yaxis.set_major_formatter(ticker.PercentFormatter(xmax=1.0))
+
     plt.show()
 
 
