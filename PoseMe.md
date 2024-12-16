@@ -175,33 +175,33 @@ As BodyLanguage gets updated, the number and layout of these tabs can change.
 ## Pose Tab
 The `Pose` Tab is the engine for BodyLanguage. Many settings in the other BodyLanguage plugins are saved when a pose is saved.
 
-Saved poses are stored as a list. Each pose can have its own list of multiple cams.
+Saved poses are stored as an ordered list. Each pose can have its own list of multiple cams.
 
 ![BL70.PM.Pose.png](images/BL70.PM.Pose.png)
 
-| Setting / Button                                                                                 | Description              |
-|--------------------------------------------------------------------------------------------------|--------------------------|
-| `Pose`              | Drop down list which selects a pose                        |
-| `Cam`               | Drop down list which selects the cam for the current pose  |
-| `Add Pose`          | Saves the current pose as a new pose                       |
-| `Add Cam`           | Saves the current cam position for the current pose as a new cam      |
-| `Update Pose`       | Overwrites the current pose                                |
-| `Update Cam`        | Overwrites the current cam position for the current pose        |
-| `Move Pose Up`      | Moves the pose up (earlier) in the pose list sequence      |
-| `Move Pose Down`    | Moves the pose down (later) in the pose list sequence              |
-| `Move Cam Up`       | Moves the cam up (earlier) in the cam list sequence of the current pose     |
-| `Move Cam Down`     | Moves the can down (later) in the cam list sequence of the current pose     |
-| `Delete Pose`       | Deletes the current pose             |
-| `Delete Cam`        | Deletes the current cam of the current pose            |
-| `Restore Root`      | Checkbox which indicates if the root (position and rotation in world space) of the pose should be restored when selecting the pose. See tutorial section for details.|
-| `Save Pose to Library`      | Saves the current pose's PoseMe settings to your local files. Allows import to another scene |
-| `Import Pose from Library`      | Import a PoseMe pose settings to your scene. Note that atom names must match imported Pose's names during import|
-| `Configure Idles` | Open the `Idles` sub-tab |
-|`Apply Idles (Global)` | Checkbox which toggles on/off all idle behaviour across all poses. |
-|`Apply Idles (This Pose)` | Checkbox which toggles on/off idle behaviour for the current pose. |
-|`Store actors:` | Information box noting which atoms are being controlled by BodyLanguage for the current pose |
-| [List of atoms] | List of checkboxes and names of atoms to include when saving the current pose |
-| Preview photo | Preview thumbnail of the current cam of the current pose |
+| Setting / Button                    | Description                                                                           |
+|-------------------------------------|---------------------------------------------------------------------------------------|
+| `Pose`                              | Drop down list which selects a pose                        |
+| `Cam`                               | Drop down list which selects the cam for the current pose  |
+| `Add Pose`                          | Saves the current pose as a new pose                       |
+| `Add Cam`                           | Saves the current cam position for the current pose as a new cam      |
+| `Update Pose`                       | Overwrites the current pose                                |
+| `Update Cam`                        | Overwrites the current cam position for the current pose        |
+| `Move Pose Up`                      | Moves the pose up (earlier) in the pose list sequence      |
+| `Move Pose Down`                    | Moves the pose down (later) in the pose list sequence              |
+| `Move Cam Up`                       | Moves the cam up (earlier) in the cam list sequence of the current pose     |
+| `Move Cam Down`                     | Moves the can down (later) in the cam list sequence of the current pose     |
+| `Delete Pose`                       | Deletes the current pose             |
+| `Delete Cam`                        | Deletes the current cam of the current pose            |
+| `Restore Root`                      | Checkbox which indicates if the root (position and rotation in world space) of the pose should be restored when selecting the pose. See tutorial section for details.|
+| `Save Pose to Library`              | Saves the current pose's PoseMe settings to your local files. Allows import to another scene |
+| `Import Pose from Library`          | Import a PoseMe pose settings to your scene. Note that atom names must match imported Pose's names during import|
+| `Configure Idles`                   | Open the `Idles` sub-tab |
+|`Apply Idles (Global)`               | Checkbox which toggles on/off all idle behaviour across all poses. |
+|`Apply Idles (This Pose)`            | Checkbox which toggles on/off idle behaviour for the current pose. |
+|`Stored actors:`                     | Information box noting which atoms are being controlled by BodyLanguage for the current pose |
+| [List of atoms]                     | List of checkboxes and names of atoms to include when saving the current pose |
+| [Preview photo]                     | Preview thumbnail of the current cam of the current pose |
 | `Restore last deleted/updated pose` | Restores the last deleted/updated pose (only useable to restore a single pose). Pose is appended to the end of the pose list (check the last level). Note also the checkbox option under the general tab to backup any deleted poses. |
 
 <!-- 
@@ -236,18 +236,19 @@ To-be clarified(?): untick 'restore root' for smooth timeline animation starts.
 
 
 # Tutorials
-This section covers how to do common tasks step-by-step.
+This section covers how to do common tasks, step-by-step.
 
-## How to Move Pose
+## How to move a pose
 
 One of the core features of poses is that you can select if you want the root to be restored, based on position and rotation. This allows poses to be moved. To move a pose to another location:
 
 1. Untick "Restore Root".
-** This makes the pose happen where the main controller of the female atom.
-** Every other atom stored with the pose is stored relative to this controller. If you move or rotate it and reload the pose, everything will move and rotate with it.
+   * This makes the pose happen where the main controller of the female atom.
+   * Every other atom stored with the pose is stored relative to this controller. If you move or rotate it and reload the pose, everything will move and rotate with it.
 2. Move and rotate the female atom into a suitable new location and rotation.
-3. Update the pose and check restore root. ** Now you can safely set up other poses in other places by moving the controllers.
-** The updated pose will restore to the new position.
+3. Update the pose and check restore root. 
+   * Now you can safely set up other poses in other places by moving the controllers.
+   * The updated pose will restore to the new position.
 
 # Gotchas, Known Issues & Work-arounds
 
