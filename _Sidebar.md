@@ -10,7 +10,7 @@
 * [Overview](https://github.com/cheesywheesy/BodyLanguage/wiki/PoseMe#overview)
 * [Features](https://github.com/cheesywheesy/BodyLanguage/wiki/PoseMe#features)
 * [User Interface](https://github.com/cheesywheesy/BodyLanguage/wiki/PoseMe#user-interface)
-* [Recipes](https://github.com/cheesywheesy/BodyLanguage/wiki/PoseMe#recipes)
+* [Tutorials](https://github.com/cheesywheesy/BodyLanguage/wiki/PoseMe#tutorials)
 
 ## FillMeUp
 * [Overview](https://github.com/cheesywheesy/BodyLanguage/wiki/FillMeUp#overview)
