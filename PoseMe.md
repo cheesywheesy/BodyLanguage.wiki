@@ -193,16 +193,20 @@ Saved poses are stored as a list. Each pose can have its own list of multiple ca
 | `Move Cam Down`     | Moves the can down (later) in the cam list sequence of the current pose     |
 | `Delete Pose`       | Deletes the current pose             |
 | `Delete Cam`        | Deletes the current cam of the current pose            |
-| `Restore Root`      | Checkbox which indicates if the root (position and rotation in world space) of the pose should be restored when selecting the pose. |
+| `Restore Root`      | Checkbox which indicates if the root (position and rotation in world space) of the pose should be restored when selecting the pose. See tutorial section for details.|
 | `Save Pose to Library`      | Saves the current pose's PoseMe settings to your local files. Allows import to another scene |
 | `Import Pose from Library`      | Import a PoseMe pose settings to your scene. Note that atom names must match imported Pose's names during import|
 | `Configure Idles` | Open the `Idles` sub-tab |
 |`Apply Idles (Global)` | Checkbox which toggles on/off all idle behaviour across all poses. |
 |`Apply Idles (This Pose)` | Checkbox which toggles on/off idle behaviour for the current pose. |
 |`Store actors:` | Information box noting which atoms are being controlled by BodyLanguage for the current pose |
-| List of atoms | List of checkboxes and names of atoms to include when saving the current pose |
+| [List of atoms] | List of checkboxes and names of atoms to include when saving the current pose |
 | Preview photo | Preview thumbnail of the current cam of the current pose |
-| Restore last deleted/updated pose | (To be clarified) |
+| `Restore last deleted/updated pose` | Restores the last deleted/updated pose (only useable to restore a single pose). Pose is appended to the end of the pose list (check the last level). Note also the checkbox option under the general tab to backup any deleted poses. |
+
+<!-- 
+To-be clarified(?): untick 'restore root' for smooth timeline animation starts.
+-->
 
 
 
@@ -231,7 +235,7 @@ Saved poses are stored as a list. Each pose can have its own list of multiple ca
 ![BL70.PM.Input.png](images/BL70.PM.Input.png)
 
 
-# Recipes
+# Tutorials
 This section covers how to do common tasks step-by-step.
 
 ## How to Move Pose
