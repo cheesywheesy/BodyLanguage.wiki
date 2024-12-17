@@ -173,7 +173,7 @@ As BodyLanguage gets updated, the number and layout of these tabs can change.
 | *Tabs showing functions in BodyLanguage version 70* |
 
 ## Pose Tab
-The `Pose` Tab is the engine for BodyLanguage. Many settings in the other BodyLanguage plugins are saved when a pose is saved.
+The `Pose` tab is the engine for BodyLanguage. Many settings in the other BodyLanguage plugins are saved when a pose is saved.
 
 Saved poses are stored as an ordered list. Each pose can have its own list of multiple cams.
 
@@ -217,7 +217,32 @@ To-be clarified(?): untick 'restore root' for smooth timeline animation starts.
 ![BL70.PM.Actions.png](images/BL70.PM.Actions.png)
 
 ## Movement Tab
+The `Movement` tab allows you to add procedural, force-driven movements to a pose. These can be automated slapping & caressing, and periodic elliptical or cyclical movements. Movements are:
+  * A `Movement` is a set of 3 forces and 3 torques acting on a rigidbody
+  * It requires a target person and a target rigidbody
+  * The forces and torques are periodical by default but can be set to constant
+  * Highly configurable with lots of randomization options
+  * Similar to VAM's native force atoms
+
+A `Movement` is saved with the pose and will be exported as such.
+
 ![BL70.PM.Movement.png](images/BL70.PM.Movement.png)
+
+| Setting / Button                    | Description                                                                           |
+|-------------------------------------|---------------------------------------------------------------------------------------|
+| `Add Slap & Caress`                 | Adds a 'Slap & Caress' movement/force. A new item will be created in a list on the same page below. The 'donor' atom will caress and periodically slap its parent atom.      |
+| `Add Misc Movement` | Adds a movement/force. A new item will be created in a list on the same page below.'|
+| `Copy Slaps` | Copies all `Slap & Caress`'s that have been created in the list to game's the clipboard.|
+| `Paste Slaps` | Pastes all `Slap & Caress`'s from game's the clipboard to this pose's `Movement`, `Slap & Caress` list.|
+| `Copy Movements` | Copies all `Movement`s that have been created in the list to game's the (contextual) clipboard.|
+| `Paste Movements` | Pastes all `Movement`s from game's the (contextual) clipboard to this pose's `Movement`, `Misc Movement` list.|
+| `Auto Parent Link Hand` | Checkbox indicating when creating a slap, if it will automatically parent-link the created `Slap & Caress` to the nearest body part of an opposing atom. |
+
+<!--
+To add screenshots including sample slaps/movements
+-->
+
+
 
 ## Levels Tab
 ![BL70.PM.Levels.png](images/BL70.PM.Levels.png)
