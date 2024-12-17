@@ -6,27 +6,28 @@ scream as they come, dim the lights with arousal; there is no end to the possibi
 Follow the steps below to get started. We recommend using [CheesyPluginSuite](#get-started-with-cheesypluginsuite-recommended),
 but feel free to use the manual approach instead if you want to exclude CheesyPluginSuite for some reason.
 
+# Installing BodyLanguage and CheesingWheesy's plugins
 
-# Get started with CheesyPluginSuite (recommended)
+## CheesyPluginSuite (recommended)
 > [!TIP]
-> CheesyPluginSuite will install all necessary dependencies needed by BodyLanguage, 
+> CheesyPluginSuite will install all necessary dependencies needed by BodyLanguage and ShakeIt, 
 > and will automatically keep your BodyLanguage packages up-to-date.
 
 1. In Virt-a-Mate, install [CheesyPluginSuite](http://hub.virtamate.com/resources/cheesypluginsuite.39196/).
     - Alternatively, you can download it manually and put it in your `AddonPackages` folder.
     - If you downloaded the package manually, restart Virt-a-Mate.
-2. Add `CheesyPluginSuite` to Session Preset and save it as default.
+2. Add `CheesyPluginSuite` to Session Preset and save it to your default Session Preset.
 
 
-# Get started manually
+## A-la-carte and manual installation
 1. In Virt-a-Mate, install the following plugins, or download manually and put them into your `AddonPackages` folder:
     - [BodyLanguage](http://hub.virtamate.com/resources/cheesypluginsuite.39196/)
     - [BodyLanguage Resources](http://hub.virtamate.com/resources/cheesypluginsuite.39196/)
     - [FocusOnMe!](http://hub.virtamate.com/resources/cheesypluginsuite.39196/)
-2. Add `FocusOnMe` to Session Preset and (optionally) update the user default. This is needed to use the [[WatchMe]] module.
+2. (Optional): Add `FocusOnMe` to Session Preset and (optionally) update the user default. This is needed to use the [[WatchMe]] module.
 
-
-# Create your first pose in your scene
+# Using BodyLanguage
+## Create your first pose in your scene
 1. Add characters into your scene.
 2. Add BodyLanguage on a female atom (**not** as a session plugin).
    - If you use `CheesyPluginSuite`, this is done for you automatically.
@@ -37,6 +38,37 @@ but feel free to use the manual approach instead if you want to exclude CheesyPl
    2. Click "Open Custom UI..." button for CheesyFX.PoseMe. This should open to the default 'Pose' submenu.
    3. Click 'Add Pose'. Under default settings, this should create a thumbnail in the top right of your screen. Selecting that thumbnail will load that pose. Additionally, your characters should start to behave 'automatically': thrusting, idling, etc.
 5. Repeat steps 3 and 4.
+
+## Adding 'life' to your models
+
+So your atoms are moving. What next? Here are some ideas to explore:
+
+1. Add `Slaps and Caress`'s:
+   1. Move a hand near another atom's body part.  
+   2. Go to the `Movement` tab and add a `Slap & Caress` action.
+   3. The hand should now automatically caress the other atom's body part, with periodic slapping
+   4. Add more if desired with other atoms or other body parts.
+   5. Adjust parameters to change who is slapping/caressing, which hand is slapping/caressing, how often, etc, saved per pose.
+
+> [!TIP]
+> The following two are easiest to understand if you use an atom/person who is not involved in thrusting or
+> other movement.
+
+2. Add idle movements (`Idles`):
+
+   1. Navigate to the 'Pose' tab.
+   2. Click 'Apply Idles (Global)' if unchecked (checked by default).
+   3. Click 'Apply Idles (This Pose) if unchecked (unchecked by default).
+   4. That's it. The model should now automatically have randomized, parameterized, 'idling' movements, saved per pose.
+3. Add some 'directed' `Movement`s:
+   1. Select a body part which you'd want to move rhythmically (e.g. a hand).
+   2. Move/adjust your pose to be in the 'middle' of the movement (e.g. move the hand to a 'waving' position)
+   3. Navigate to the 'Movement' tab and add a 'Movement'
+   4. Click into the added Movement and select the desired atom and body part. (e.g. select your `Person` as relevant and `lHand` or `rHand` is relevant)
+   5. Adjust cycle and circle forces (e.g. adjust the movement of the hand to try to make it wave).
+   6. Add more if desired, saved per pose.
+
+
 
 
 # More Info
