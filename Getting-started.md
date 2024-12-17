@@ -35,8 +35,8 @@ but feel free to use the manual approach instead if you want to exclude CheesyPl
 3. Pose the characters using your methods of choice.
 4. Add a pose in [[PoseMe]]:
    1. Go to the female atom's Plugins menu.
-   2. Click "Open Custom UI..." button for CheesyFX.PoseMe. This should open to the default 'Pose' submenu.
-   3. Click 'Add Pose'. Under default settings, this should create a thumbnail in the top right of your screen. Selecting that thumbnail will load that pose. Additionally, your characters should start to behave 'automatically': thrusting, idling, etc.
+   2. Click `Open Custom UI...` button for CheesyFX.PoseMe. This should open to the default `Pose` tab.
+   3. Click `Add Pose`. Under default settings, this should create a thumbnail in the top right of your screen. Selecting that thumbnail will load that pose. Additionally, your characters should start to behave 'automatically': thrusting, idling, etc.
 5. Repeat steps 3 and 4.
 
 ## Adding 'life' to your models
@@ -51,16 +51,22 @@ So your atoms are moving. What next? Here are some ideas to explore:
    5. Adjust parameters to change who is slapping/caressing, which hand is slapping/caressing, how often, etc, saved per pose.
 
 > [!TIP]
-> The following two are easiest to understand if you use an atom/person who is not involved in thrusting or
+> The following three are easiest to understand if you use an atom/person who is not involved in thrusting or
 > other movement.
 
 2. Add idle movements (`Idles`):
-
    1. Navigate to the 'Pose' tab.
    2. Click 'Apply Idles (Global)' if unchecked (checked by default).
    3. Click 'Apply Idles (This Pose) if unchecked (unchecked by default).
    4. That's it. The model should now automatically have randomized, parameterized, 'idling' movements, saved per pose.
-3. Add some 'directed' `Movement`s:
+
+3. Add `Gaze`s:
+   1. Navigate to the `Gaze` tab.
+   2. Navigate to the `Clients` sub-tab
+   3. Check the atoms you wish to have `Gaze` work on
+   4. Your atoms should now be looking around the room.
+
+4. Add some 'directed' `Movement`s:
    1. Select a body part which you'd want to move rhythmically (e.g. a hand).
    2. Move/adjust your pose to be in the 'middle' of the movement (e.g. move the hand to a 'waving' position)
    3. Navigate to the 'Movement' tab and add a 'Movement'
