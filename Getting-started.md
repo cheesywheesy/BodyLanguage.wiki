@@ -26,7 +26,7 @@ but feel free to use the manual approach instead if you want to exclude CheesyPl
 2. Add `FocusOnMe` to Session Preset and (optionally) update the user default. This is needed to use the [[WatchMe]] module.
 
 
-# Create a scene
+# Create your first pose in your scene
 1. Add characters into your scene.
 2. Add BodyLanguage on a female atom (**not** as a session plugin).
    - If you use `CheesyPluginSuite`, this is done for you automatically.
@@ -40,6 +40,6 @@ but feel free to use the manual approach instead if you want to exclude CheesyPl
 
 
 # More Info
-* When starting out, we recommend you focus on [[PoseMe]] first. Other functions are either automated or more advanced.
+* When starting out, we recommend you focus on [[PoseMe]] first. Other functions are either automated or more advanced. Check out any tutorials that have been created in each plugin on the side bar (in progress).
 * I recently posted to a discussion on the hub on how to start with BL: https://hub.virtamate.com/threads/can-anyone-make-a-tutorial-on-using-the-cheesyfxs-plug-in-poseme-thank-you.52103/#post-158294
 * The best source for in-depth knowledge are the [update posts on Vam Hub](https://hub.virtamate.com/resources/bodylanguage.38208/updates).
