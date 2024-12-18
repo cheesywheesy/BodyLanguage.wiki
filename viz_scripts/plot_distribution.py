@@ -143,7 +143,8 @@ def plot_distribution(mean=0, delta=1, sharpness=3, onesided=False, normal=True)
 
     # Format y-axis to display percentage
     axs.set_ylabel('Probability')
-    axs.yaxis.set_major_formatter(ticker.PercentFormatter(xmax=1.0))
+    axs.yaxis.set_ticks([])
+    # axs.yaxis.set_major_formatter(ticker.PercentFormatter(xmax=1.0))
 
     # Annotate delta as a range
     delta_color = 'xkcd:aqua blue'
