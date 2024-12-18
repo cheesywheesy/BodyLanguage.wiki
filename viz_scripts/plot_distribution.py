@@ -110,6 +110,12 @@ def plot_distribution(mean=0, delta=1, sharpness=3, onesided=False, normal=True)
     # Create figure so we can customize its appearance
     fig, axs = plt.subplots(1, 1)
 
+    # Change background color to something that doesn't burn eyes
+    # https://matplotlib.org/stable/gallery/color/named_colors.html
+    background_color = 'silver'
+    fig.patch.set_facecolor(background_color)
+    axs.set_facecolor(background_color)
+
     # Normalize inputs by total number of samples
     # axs.stairs(counts/x.size, bins)
     # N is the count in each bin, bins is the lower-limit of the bin
