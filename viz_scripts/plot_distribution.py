@@ -140,14 +140,21 @@ def plot_distribution(mean=0, delta=1, sharpness=3, onesided=False, normal=True)
     axs.yaxis.set_major_formatter(ticker.PercentFormatter(xmax=1.0))
 
     # Annotate delta as a range
-    anno_color = 'xkcd:aqua blue'
-    anno_linewidth = 2
+    delta_color = 'xkcd:aqua blue'
+    linewidth = 2
     axs.annotate('', xy=(mean, EPSILON), xytext=(mean + delta, EPSILON),
-                 arrowprops={'arrowstyle': '|-|', 'color': anno_color, 'linewidth': anno_linewidth,
+                 arrowprops={'arrowstyle': '|-|', 'color': delta_color, 'linewidth': linewidth,
                              'shrinkA': 0, 'shrinkB': 0})
-    axs.annotate(text='delta = {}'.format(delta), color=anno_color, weight='bold',
+    axs.annotate(text='delta = {}'.format(delta), color=delta_color, weight='bold',
                  xy=((mean + mean + delta) / 2, EPSILON - 0.003),
                  ha='center', va='center')
+
+    # Annotate mean
+    mean_color = 'xkcd:raspberry'
+    axs.annotate(text='mean = {}'.format(mean), xy=(mean, 0), xytext=(mean, EPSILON * 3),
+                 color=mean_color, weight='bold', horizontalalignment='center',
+                 arrowprops={'arrowstyle': '-|>', 'color': mean_color, 'linewidth': linewidth,
+                             'connectionstyle': 'arc3,rad={}.3'.format('' if delta >= 0 else '-')})
 
     plt.show()
 
