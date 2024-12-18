@@ -77,6 +77,12 @@ def gen_value(mean = 0, delta = 1, sharpness = 3, onesided = False, useNormalD =
     if delta == 0:
         return mean
 
+    if not useNormalD:
+        if onesided:
+            return RNG.uniform(low=mean, high=mean+delta) if delta > 0 else RNG.uniform(low=mean+delta, high=mean)
+        else:
+            return RNG.uniform(low=mean-delta, high=mean+delta)
+
     # Uniform random numbers between -1 (inclusive) and 1 (exclusive)
     S = 1.0
     while S >= 1.0:
@@ -104,7 +110,7 @@ def plot_distribution(mean=0, delta=1, sharpness=3, onesided=False, normal=True)
 
     See: https://matplotlib.org/stable/gallery/statistics/hist.html
     """
-    iter = (gen_value(mean, delta, sharpness, onesided, normal) for _ in
+    iter = (gen_value(mean, delta, sharpness, onesided, useNormalD=normal) for _ in
             range(SIMULATION_ROUNDS))
     x = np.fromiter(iter, float, SIMULATION_ROUNDS)
     counts, bins = np.histogram(x, bins=N_BINS)
