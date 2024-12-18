@@ -68,6 +68,8 @@ SIMULATION_ROUNDS = 100000
 # value ranges. A middling value is chosen as a compromise.
 N_BINS = 32
 
+EPSILON = 0.006
+
 def gen_value(mean = 0, delta = 1, sharpness = 3, onesided = False, useNormalD = True):
     """
     Generate random output.
@@ -137,7 +139,17 @@ def plot_distribution(mean=0, delta=1, sharpness=3, onesided=False, normal=True)
     axs.set_ylabel('Probability')
     axs.yaxis.set_major_formatter(ticker.PercentFormatter(xmax=1.0))
 
+    # Annotate delta as a range
+    anno_color = 'xkcd:aqua blue'
+    anno_linewidth = 2
+    axs.annotate('', xy=(mean, EPSILON), xytext=(mean + delta, EPSILON),
+                 arrowprops={'arrowstyle': '|-|', 'color': anno_color, 'linewidth': anno_linewidth,
+                             'shrinkA': 0, 'shrinkB': 0})
+    axs.annotate(text='delta = {}'.format(delta), color=anno_color, weight='bold',
+                 xy=((mean + mean + delta) / 2, EPSILON - 0.003),
+                 ha='center', va='center')
+
     plt.show()
 
 
-plot_distribution(mean=100, delta=30, sharpness=3, onesided=False, normal=True)
+plot_distribution(mean=100, delta=-30, sharpness=3, onesided=False, normal=True)
