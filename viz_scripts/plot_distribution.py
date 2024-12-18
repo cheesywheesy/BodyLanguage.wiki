@@ -153,7 +153,8 @@ def plot_distribution(mean=0, delta=1, sharpness=3, onesided=False, normal=True)
                  arrowprops={'arrowstyle': '|-|', 'color': delta_color, 'linewidth': linewidth,
                              'shrinkA': 0, 'shrinkB': 0})
     axs.annotate(text='delta = {}'.format(delta), color=delta_color, weight='bold',
-                 xy=((mean + mean + delta) / 2, EPSILON - 0.003),
+                 xy=((mean + mean + delta) / 2, EPSILON),
+                 xytext=(0, 10), textcoords='offset points',
                  ha='center', va='center')
 
     # Annotate mean
