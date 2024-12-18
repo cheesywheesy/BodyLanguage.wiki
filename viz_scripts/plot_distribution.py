@@ -119,10 +119,12 @@ def plot_distribution(mean=0, delta=1, sharpness=3, onesided=False, normal=True)
     fracs = N / N.max()
 
     # we need to normalize the data to 0..1 for the full range of the colormap
-    norm = colors.Normalize(fracs.min(), fracs.max() * 1.3)
+    norm = colors.Normalize(fracs.min(), fracs.max())
     # Now, we'll loop through our objects and set the color of each accordingly
     for thisfrac, thispatch in zip(fracs, patches):
-        color = plt.cm.viridis(norm(thisfrac))
+        # Color map should be one that is readable at both ends of the spectrum
+        # see: https://matplotlib.org/stable/gallery/color/colormap_reference.html
+        color = plt.cm.copper(norm(thisfrac))
         thispatch.set_facecolor(color)
 
     # Format y-axis to display percentage
