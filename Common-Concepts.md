@@ -26,7 +26,19 @@ BodyLanguage Forces and Torques generally only apply to parts of the `Mesh Rig`.
 # Force and Torque
 A Force applies movement in a straight line to a physics object. A Torque applies a rotation or twisting motion around an axis.
 
-Forces and Torques in BodyLanguage are often *cyclical*, i.e. they are applied repeatedly in cycles. Each Force and Torque has the following properties:
+Applying a Force to a physics object changes the object's velocity.
+Similarly, applying a Torque to a physics object changes the object's angular velocity.
+For the same force or torque strength, the amount of change produced is affected by the object's mass: double the mass,
+amount of change is halved, triple the mass, amount of change is reduced to 1/3, etc.
+
+In VaM, different body parts have different mass values (as you may expect), so the same amount of force will produce
+different changes when applied to different body parts.
+
+# Cyclical Force and Torque
+Some Forces and Torques produced by BodyLanguage are *cyclical*, i.e. they are applied repeatedly in cycles.
+Examples are thrust force produced by [[FillMeUp]] and movements in [[PoseMe]].
+
+Each cyclical Force and Torque has the following properties:
 * `Amplitude`: The desired strength of a Force (measured in `Newtons`) or Torque (measured in `Newton-meters`). 
 * `Quickness`: How quickly (in fraction of `Period`) the actual force or torque applied on the physics object builds up to the desired `Amplitude`.
   * At `Quickness = 1`, the actual force or torque reaches the `Amplitude` value at the end of the `Period` duration,
