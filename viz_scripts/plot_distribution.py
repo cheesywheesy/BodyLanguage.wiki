@@ -1,7 +1,5 @@
 import matplotlib.pyplot as plt
-import matplotlib.ticker as ticker
 import numpy as np
-from matplotlib import colors
 
 """
 Make plots of normal distribution using Monte Carlo simulation.
