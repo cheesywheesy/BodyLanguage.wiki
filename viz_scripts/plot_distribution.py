@@ -129,19 +129,8 @@ def plot_distribution(mean=0, delta=1, sharpness=3, onesided=False, normal=True)
     # N is the count in each bin, bins is the lower-limit of the bin
     label = 'Mean = {}\nDelta = {}\nSharpness = {}'.format(mean, delta, sharpness)
 
-    N, bins, patches = axs.hist(bins[:-1], bins, weights=counts / x.size, label=label)
-
-    # We'll color code by height, but you could use any scalar
-    fracs = N / N.max()
-
-    # we need to normalize the data to 0..1 for the full range of the colormap
-    norm = colors.Normalize(fracs.min(), fracs.max())
-    # Now, we'll loop through our objects and set the color of each accordingly
-    for thisfrac, thispatch in zip(fracs, patches):
-        # Color map should be one that is readable at both ends of the spectrum
-        # see: https://matplotlib.org/stable/gallery/color/colormap_reference.html
-        color = plt.cm.copper(norm(thisfrac))
-        thispatch.set_facecolor(color)
+    graph_color = 'xkcd:copper'
+    axs.hist(bins[:-1], bins, histtype='step', weights=counts / x.size, label=label, color=graph_color)
 
     # Format y-axis to display percentage
     axs.set_ylabel('Probability')
@@ -149,7 +138,7 @@ def plot_distribution(mean=0, delta=1, sharpness=3, onesided=False, normal=True)
     # axs.yaxis.set_major_formatter(ticker.PercentFormatter(xmax=1.0))
 
     # Annotate delta as a range
-    delta_color = 'xkcd:aqua blue'
+    delta_color = 'xkcd:orange'
     linewidth = 2
     axs.annotate('', xy=(mean, EPSILON), xytext=(mean + delta, EPSILON),
                  arrowprops={'arrowstyle': '|-|', 'color': delta_color, 'linewidth': linewidth,
