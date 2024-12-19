@@ -64,9 +64,9 @@ SIMULATION_ROUNDS = 100000
 # Very large number of bins lead to each bin being a very small percentage,
 # which may not be as useful when explaining to users the likelihood of
 # value ranges. A middling value is chosen as a compromise.
-N_BINS = 32
+N_BINS = 128
 
-EPSILON = 0.006
+EPSILON = 0.004
 
 def gen_value(mean = 0, delta = 1, sharpness = 3, onesided = False, useNormalD = True):
     """
