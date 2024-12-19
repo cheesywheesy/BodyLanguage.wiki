@@ -127,7 +127,9 @@ def plot_distribution(mean=0, delta=1, sharpness=3, onesided=False, normal=True)
     # Normalize inputs by total number of samples
     # axs.stairs(counts/x.size, bins)
     # N is the count in each bin, bins is the lower-limit of the bin
-    N, bins, patches = axs.hist(bins[:-1], bins, weights=counts / x.size)
+    label = 'Mean = {}\nDelta = {}\nSharpness = {}'.format(mean, delta, sharpness)
+
+    N, bins, patches = axs.hist(bins[:-1], bins, weights=counts / x.size, label=label)
 
     # We'll color code by height, but you could use any scalar
     fracs = N / N.max()
@@ -163,6 +165,9 @@ def plot_distribution(mean=0, delta=1, sharpness=3, onesided=False, normal=True)
                  color=mean_color, weight='bold', horizontalalignment='center',
                  arrowprops={'arrowstyle': '-|>', 'color': mean_color, 'linewidth': linewidth,
                              'connectionstyle': 'arc3,rad={}.3'.format('' if delta >= 0 else '-')})
+
+    # Add legends box to figure
+    axs.legend()
 
     plt.show()
 
