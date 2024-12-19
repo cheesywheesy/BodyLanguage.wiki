@@ -141,14 +141,14 @@ def plot_distribution(mean=0, delta=1, sharpness=3, onesided=False, normal=True)
     axs.annotate('', xy=(mean, EPSILON), xytext=(mean + delta, EPSILON),
                  arrowprops={'arrowstyle': '|-|', 'color': delta_color, 'linewidth': linewidth,
                              'shrinkA': 0, 'shrinkB': 0})
-    axs.annotate(text='delta = {}'.format(delta), color=delta_color, weight='bold',
+    axs.annotate(text='Delta', color=delta_color, weight='bold',
                  xy=((mean + mean + delta) / 2, EPSILON),
                  xytext=(0, 10), textcoords='offset points',
                  ha='center', va='center')
 
     # Annotate mean
     mean_color = 'xkcd:raspberry'
-    axs.annotate(text='mean = {}'.format(mean), xy=(mean, 0), xytext=(mean, EPSILON * 3),
+    axs.annotate(text='Mean', xy=(mean, 0), xytext=(mean, EPSILON * 3),
                  color=mean_color, weight='bold', horizontalalignment='center',
                  arrowprops={'arrowstyle': '-|>', 'color': mean_color, 'linewidth': linewidth,
                              'connectionstyle': 'arc3,rad={}.3'.format('' if delta >= 0 else '-')})
