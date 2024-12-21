@@ -1,3 +1,5 @@
+from dataclasses import dataclass
+
 import matplotlib.pyplot as plt
 import numpy as np
 
@@ -68,18 +70,30 @@ N_BINS = 128
 
 EPSILON = 0.004
 
-def gen_value(mean = 0, delta = 1, sharpness = 3, onesided = False, useNormalD = True):
+@dataclass
+class Distribution:
+    """Holds parameters for a distribution (could be normal, uniform, onesided)."""
+    normal : bool = True
+    onesided : bool = False
+    mean : float = 0
+    delta : float = 1
+    sharpness : float = 3
+
+
+def gen_value(d: Distribution):
     """
     Generate random output.
     """
-    if delta == 0:
-        return mean
+    if d.delta == 0:
+        return d.mean
 
-    if not useNormalD:
-        if onesided:
-            return RNG.uniform(low=mean, high=mean+delta) if delta > 0 else RNG.uniform(low=mean+delta, high=mean)
+    if not d.normal:
+        if d.onesided:
+            return RNG.uniform(low=d.mean, high=d.mean + d.delta) if d.delta > 0 \
+                else RNG.uniform(low=d.mean + d.delta, high=d.mean)
         else:
-            return RNG.uniform(low=mean-delta, high=mean+delta) if delta > 0 else RNG.uniform(low=mean+delta, high=mean-delta)
+            return RNG.uniform(low=d.mean - d.delta, high=d.mean + d.delta) if d.delta > 0 \
+                else RNG.uniform(low=d.mean + d.delta, high=d.mean - d.delta)
 
     # Uniform random numbers between -1 (inclusive) and 1 (exclusive)
     S = 1.0
@@ -92,25 +106,24 @@ def gen_value(mean = 0, delta = 1, sharpness = 3, onesided = False, useNormalD =
     # Standard Normal Distribution
     std = u * np.sqrt(-2 * np.log(S) / S)
 
-    delta_abs = np.abs(delta)
-    sigma = delta_abs / sharpness
-    output = np.clip(std * sigma + mean, mean - delta_abs, mean + delta_abs)
-    if onesided:
+    delta_abs = np.abs(d.delta)
+    sigma = delta_abs / d.sharpness
+    output = np.clip(std * sigma + d.mean, d.mean - delta_abs, d.mean + delta_abs)
+    if d.onesided:
         # onesided distribution
-        output = np.sign(delta) * np.abs(output-mean) + mean
-    
+        output = np.sign(d.delta) * np.abs(output - d.mean) + d.mean
+
     return output
 
 
-def plot_distribution(mean=0, delta=1, sharpness=3, onesided=False, normal=True):
+def plot_distribution(d : Distribution):
     """
     Generate a plot of the distribution.
 
     See: https://matplotlib.org/stable/gallery/statistics/hist.html
     """
-    iter = (gen_value(mean, delta, sharpness, onesided, useNormalD=normal) for _ in
-            range(SIMULATION_ROUNDS))
-    x = np.fromiter(iter, float, SIMULATION_ROUNDS)
+    gen_value_iter = (gen_value(d) for _ in range(SIMULATION_ROUNDS))
+    x = np.fromiter(gen_value_iter, float, SIMULATION_ROUNDS)
     counts, bins = np.histogram(x, bins=N_BINS)
 
     # Create figure so we can customize its appearance
@@ -125,7 +138,7 @@ def plot_distribution(mean=0, delta=1, sharpness=3, onesided=False, normal=True)
     # Normalize inputs by total number of samples
     # axs.stairs(counts/x.size, bins)
     # N is the count in each bin, bins is the lower-limit of the bin
-    label = 'Mean = {}\nDelta = {}\nSharpness = {}'.format(mean, delta, sharpness)
+    label = 'Mean = {}\nDelta = {}\nSharpness = {}'.format(d.mean, d.delta, d.sharpness)
 
     graph_color = 'xkcd:copper'
     axs.hist(bins[:-1], bins, histtype='step', weights=counts / x.size, label=label, color=graph_color)
@@ -138,20 +151,20 @@ def plot_distribution(mean=0, delta=1, sharpness=3, onesided=False, normal=True)
     # Annotate delta as a range
     delta_color = 'xkcd:orange'
     linewidth = 2
-    axs.annotate('', xy=(mean, EPSILON), xytext=(mean + delta, EPSILON),
+    axs.annotate('', xy=(d.mean, EPSILON), xytext=(d.mean + d.delta, EPSILON),
                  arrowprops={'arrowstyle': '|-|', 'color': delta_color, 'linewidth': linewidth,
                              'shrinkA': 0, 'shrinkB': 0})
     axs.annotate(text='Delta', color=delta_color, weight='bold',
-                 xy=((mean + mean + delta) / 2, EPSILON),
+                 xy=((d.mean + d.mean + d.delta) / 2, EPSILON),
                  xytext=(0, 10), textcoords='offset points',
                  ha='center', va='center')
 
     # Annotate mean
     mean_color = 'xkcd:raspberry'
-    axs.annotate(text='Mean', xy=(mean, 0), xytext=(mean, EPSILON * 3),
+    axs.annotate(text='Mean', xy=(d.mean, 0), xytext=(d.mean, EPSILON * 3),
                  color=mean_color, weight='bold', horizontalalignment='center',
                  arrowprops={'arrowstyle': '-|>', 'color': mean_color, 'linewidth': linewidth,
-                             'connectionstyle': 'arc3,rad={}.3'.format('' if delta >= 0 else '-')})
+                             'connectionstyle': 'arc3,rad={}.3'.format('' if d.delta >= 0 else '-')})
 
     # Add legends box to figure
     axs.legend()
@@ -159,4 +172,4 @@ def plot_distribution(mean=0, delta=1, sharpness=3, onesided=False, normal=True)
     plt.show()
 
 
-plot_distribution(mean=100, delta=-30, sharpness=3, onesided=False, normal=True)
+plot_distribution(Distribution(mean=100, delta=-30, sharpness=3, onesided=False, normal=True))
