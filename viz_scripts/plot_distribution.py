@@ -36,6 +36,12 @@ class Distribution:
     delta : float = 1
     sharpness : float = 3
 
+    def get_title(self):
+        return '{} {} Distribution (Mean={},Delta={},Sharpness={})'.format(
+            'Onesided' if self.onesided else '',
+            'Normal' if self.normal else 'Uniform',
+            self.mean, self.delta, self.sharpness).strip()
+
 
 def gen_value(d: Distribution):
     """
@@ -125,6 +131,9 @@ def plot_distribution(d : Distribution):
 
     # Add legends box to figure
     axs.legend()
+
+    # Add title to figure
+    axs.set_title(d.get_title())
 
     plt.show()
 
