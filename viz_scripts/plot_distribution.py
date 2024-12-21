@@ -79,63 +79,75 @@ def gen_value(d: Distribution):
     return output
 
 
-def plot_distribution(d : Distribution):
+def plot_distribution(ds : list[Distribution]):
     """
     Generate a plot of the distribution.
 
     See: https://matplotlib.org/stable/gallery/statistics/hist.html
     """
-    gen_value_iter = (gen_value(d) for _ in range(SIMULATION_ROUNDS))
-    x = np.fromiter(gen_value_iter, float, SIMULATION_ROUNDS)
-    counts, bins = np.histogram(x, bins=N_BINS)
-
     # Create figure so we can customize its appearance
-    fig, axs = plt.subplots(1, 1)
+    fig, axs = plt.subplots(1, len(ds))
 
-    # Change background color to something that doesn't burn eyes
-    # https://matplotlib.org/stable/gallery/color/named_colors.html
-    background_color = 'silver'
-    fig.patch.set_facecolor(background_color)
-    axs.set_facecolor(background_color)
+    for i, d in enumerate(ds):
+        gen_value_iter = (gen_value(d) for _ in range(SIMULATION_ROUNDS))
+        x = np.fromiter(gen_value_iter, float, SIMULATION_ROUNDS)
+        counts, bins = np.histogram(x, bins=N_BINS)
 
-    # Normalize inputs by total number of samples
-    # axs.stairs(counts/x.size, bins)
-    # N is the count in each bin, bins is the lower-limit of the bin
-    label = 'Mean = {}\nDelta = {}\nSharpness = {}'.format(d.mean, d.delta, d.sharpness)
+        # Get Axis from fig.axes which will still work with 1 row/column
+        ax = fig.axes[i]
 
-    graph_color = 'xkcd:copper'
-    axs.hist(bins[:-1], bins, histtype='step', weights=counts / x.size, label=label, color=graph_color)
+        # Change background color to something that doesn't burn eyes
+        # https://matplotlib.org/stable/gallery/color/named_colors.html
+        background_color = 'silver'
+        fig.patch.set_facecolor(background_color)
+        ax.set_facecolor(background_color)
 
-    # Format y-axis to display percentage
-    axs.set_ylabel('Probability')
-    axs.yaxis.set_ticks([])
-    # axs.yaxis.set_major_formatter(ticker.PercentFormatter(xmax=1.0))
+        # Normalize inputs by total number of samples
+        # axs.stairs(counts/x.size, bins)
+        # N is the count in each bin, bins is the lower-limit of the bin
+        label = 'Mean = {}\nDelta = {}\nSharpness = {}'.format(d.mean, d.delta, d.sharpness)
 
-    # Annotate delta as a range
-    delta_color = 'xkcd:orange'
-    linewidth = 2
-    axs.annotate('', xy=(d.mean, EPSILON), xytext=(d.mean + d.delta, EPSILON),
-                 arrowprops={'arrowstyle': '|-|', 'color': delta_color, 'linewidth': linewidth,
-                             'shrinkA': 0, 'shrinkB': 0})
-    axs.annotate(text='Delta', color=delta_color, weight='bold',
-                 xy=((d.mean + d.mean + d.delta) / 2, EPSILON),
-                 xytext=(0, 10), textcoords='offset points',
-                 ha='center', va='center')
+        graph_color = 'xkcd:copper'
+        ax.hist(bins[:-1], bins, histtype='step', weights=counts / x.size, label=label, color=graph_color)
 
-    # Annotate mean
-    mean_color = 'xkcd:raspberry'
-    axs.annotate(text='Mean', xy=(d.mean, 0), xytext=(d.mean, EPSILON * 3),
-                 color=mean_color, weight='bold', horizontalalignment='center',
-                 arrowprops={'arrowstyle': '-|>', 'color': mean_color, 'linewidth': linewidth,
-                             'connectionstyle': 'arc3,rad={}.3'.format('' if d.delta >= 0 else '-')})
+        # Format y-axis to display percentage
+        ax.set_ylabel('Probability')
+        ax.yaxis.set_ticks([])
+        # axs.yaxis.set_major_formatter(ticker.PercentFormatter(xmax=1.0))
 
-    # Add legends box to figure
-    axs.legend()
+        # Annotate delta as a range
+        delta_color = 'xkcd:orange'
+        linewidth = 2
+        ax.annotate('', xy=(d.mean, EPSILON), xytext=(d.mean + d.delta, EPSILON),
+                     arrowprops={'arrowstyle': '|-|', 'color': delta_color, 'linewidth': linewidth,
+                                 'shrinkA': 0, 'shrinkB': 0})
+        ax.annotate(text='Delta', color=delta_color, weight='bold',
+                     xy=((d.mean + d.mean + d.delta) / 2, EPSILON),
+                     xytext=(0, 10), textcoords='offset points',
+                     ha='center', va='center')
 
-    # Add title to figure
-    axs.set_title(d.get_title())
+        # Annotate mean
+        mean_color = 'xkcd:raspberry'
+        ax.annotate(text='Mean', xy=(d.mean, 0), xytext=(d.mean, EPSILON * 3),
+                     color=mean_color, weight='bold', horizontalalignment='center',
+                     arrowprops={'arrowstyle': '-|>', 'color': mean_color, 'linewidth': linewidth,
+                                 'connectionstyle': 'arc3,rad={}.3'.format('' if d.delta >= 0 else '-')})
+
+        # Add legends box to figure
+        ax.legend()
+
+        # Add title to figure
+        ax.set_title(d.get_title())
 
     plt.show()
 
 
-plot_distribution(Distribution(mean=100, delta=-30, sharpness=3, onesided=False, normal=True))
+plot_distribution(
+    [Distribution(mean=100, delta=-30, sharpness=3, onesided=False, normal=True),])
+
+plot_distribution(
+    [Distribution(mean=100, delta=-30, sharpness=3, onesided=False, normal=True),
+     Distribution(mean=100, delta=-30, sharpness=3, onesided=True, normal=True),
+     Distribution(mean=100, delta=-30, sharpness=3, onesided=False, normal=False),
+     Distribution(mean=100, delta=-30, sharpness=3, onesided=True, normal=False),
+     ])
