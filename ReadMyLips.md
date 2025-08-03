@@ -25,6 +25,7 @@ The expression system use 2 morphs pools to change the female atom's expressions
 As of version 71, the Joy pool has the following morphs:
 <details>
 <summary>Built-in Joy morphs - click to expand</summary>
+
 - Desire
 - Excitement
 - Flirting
@@ -97,6 +98,7 @@ In addition the Displease pool also contains morphs packaged under the path `Cus
 
 <details>
 <summary>Additional Displease morphs - click to expand</summary>
+
 - BL_2022 Anger 1 Redone
 - BL_2022 Anger 2 Redone
 - BL_2022 Disagree
