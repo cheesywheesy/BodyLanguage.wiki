@@ -161,6 +161,15 @@ The options are
 | ![BL71.PM.Gaze.Performance.SubTargetOcclusion.png](images/BL71.PM.Gaze.Performance.SubTargetOcclusion.png) | `SubTarget Occlusion` |
 
 
+## Dialogs
+
+VaM comes with a built-in system to visually display a Person Atom's speech and thought using speech bubbles 💬 and thought bubbles 💭. The bubbles are accessible with VaM's triggers. However, the process of adding them can be [quite cumbersome](https://hub.virtamate.com/threads/how-to-add-speech-text-bubbles.420/).
+
+The dialog system allows the user to easily specify speech and thought bubbles to be automatically displayed after a pose or cam is switched to.
+
+![BL70.PM.Dialogs.png](images/BL70.PM.Dialogs.png)
+
+
 # User Interface
 This section shows the user interface and how the user can use it to interact with the above features at a nut-and-bolt level.
 
@@ -208,10 +217,6 @@ Saved poses are stored as an ordered list. Each pose can have its own list of mu
 To-be clarified(?): untick 'restore root' for smooth timeline animation starts.
 -->
 
-
-
-## Dialogs Tab
-![BL70.PM.Dialogs.png](images/BL70.PM.Dialogs.png)
 
 ## Actions Tab
 ![BL70.PM.Actions.png](images/BL70.PM.Actions.png)
