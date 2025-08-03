@@ -56,28 +56,62 @@ of the first phase (i.e. "going in" phase) divided by the entire `Period` durati
 <!--
   A countdown timer is started when each cycle begins.
   When the timer reaches zero, a new cycle starts, with a potentially different `Period`.
+
+  Period is the time that is needed to fulfill a full cycle and quickness manages how quickly the force builds up in one direction. If period is low (high frequency) and quickness is low there will be just a tiny wiggle. If the quickness is high it will be a furious fucking.
+  If period is high (low frequency) there can be either huge strokes (high quickness) or slow fucking (low quickness).
+  
+  ## Quickness
+  Well, that's kinda how physics work in general. If you have force acting on a body which rapidly changes direction it won't lead to much movement, because forcees lead to acceleration in the first place. And if the acceleration hasn't much time to act on the body cause the direction changes shortly after, there won't be much gain in speed.
+  
+  This is even more so true in VaM, because forces build up "slowly". You can see that in timeline: Fast moving controllers lead to small amplitudes. Hence I don't like the speed parameter in timeline.
+  
+  In BL you should not only increase the amplitude, but also the quickness. This determines how fast the forces build up and change direction. With high quickness you can have a high amplitude while having a low period (high frequency).
 -->
 
-<!--
-Period is the time that is needed to fulfill a full cycle and quickness manages how quickly the force builds up in one direction. If period is low (high frequency) and quickness is low there will be just a tiny wiggle. If the quickness is high it will be a furious fucking.
-If period is high (low frequency) there can be either huge strokes (high quickness) or slow fucking (low quickness).
+All of the above properties are [randomizable](#Randomizable-Values), meaning they can be randomly selected
+from a normal distribution, a one-sided normal distribution, or a uniform distribution.
+The properties can change independently of each other.
 
-## Quickness
-Well, that's kinda how physics work in general. If you have force acting on a body which rapidly changes direction it won't lead to much movement, because forcees lead to acceleration in the first place. And if the acceleration hasn't much time to act on the body cause the direction changes shortly after, there won't be much gain in speed.
+In addition, Forces and Torques also have the following properties:
+* Offset
+* Apply On Return
+* Constant Force
 
-This is even more so true in VaM, because forces build up "slowly". You can see that in timeline: Fast moving controllers lead to small amplitudes. Hence I don't like the speed parameter in timeline.
+  [//]: # (* The offset doesn't affect the distribution. It lets you apply a constant force along the oscillating direction. It will build up depending on the offset quickness as soon as the orifice is triggered. Use this to make the actors actively close the gap if your controller setup would only allow for tip fucking. You can also have a higher amplitude this way without him constantly popping out.)
 
-In BL you should not only increase the amplitude, but also the quickness. This determines how fast the forces build up and change direction. With high quickness you can have a high amplitude while having a low period (high frequency).
+Each Force or Torque can also be synced to another Force or Torque.
 
+# Randomizable Values
+Often, numerical values in BodyLanguage are randomizable. Each randomizable value has the following properties:
+
+* `Mean`: If not using `Onesided Distribution`, this is the average target value. If using `Onesided Distribution`, 
+this is actually either the minimum or maximum value of the range. 
+It's the minimum value if `Delta` > 0, and maximum value if `Delta` < 0.
+* `Delta`: The maximum permitted variation from the `Mean` value. If `Delta = 0`, the value is not randomized
+(its value will always be `Mean`). If `Delta` is non-zero, the range of possible values is as follows: 
+  * If not using `Onesided Distribution`, possible values are within the range `[Mean - |Delta|, Mean + |Delta|]`.
+  * If using `Onsided Distribution`, possible values are between `Mean` and `Mean + Delta`.
+* `Sharpness`: Distribution sharpness makes the bell curve more narrow. In other words, it makes the values closer to
+the mean even more likely, and makes values far away from the mean (extreme values) even less likely to occur. This
+property is only relevant if `Use Normal Distribution` is set.
+ * `Use Normal Distribution`: If set, values closer to `Mean` are [more likely](#normal-distribution) to be generated.
+ If this is not set, all values inside the range of possible values are [equally likely](#uniform-distribution). 
+* `Onesided Distribution`: If set, generated values will be between `Mean` and `Mean + Delta`. If not set, generated
+values will be between `Mean - Delta` and `Mean + Delta`.
+
+<!-- TBD
+* `Transition Quickness Mean`
+* `Transition Quickness Delta`
+* `Randomize Time Mean`
+* `Randomize Time Delta`
 -->
 
-# Mean, Delta & Distribution
-Distribution sharpness makes the bell curve more narrow. In other words, it makes the values closer to the mean more likely, and makes values far away from the mean (extreme values) less likely to occur.
-
-The offset doesn't effect the distribution. It let's you apply a constant force along the oscillating direction. It will build up depending on the offset quickness as soon as the orifice is triggered. Use this to make the actors actively close the gap if your controller setup would only allow for tip fucking. You can also have a higher amplitude this way without him constantly popping out.
+## Normal Distribution
 
 ## One-sided Distribution
 One-sided simply cuts one side of the curve and adds it to the other side. Normally, if mean is 10 and delta is 3, you can have values from 7 to 13. If you tick one-sided only values from 10 to 13 are possible. If delta was -3 only values from 7 to 10. Sometimes you want either the min or the max to be the most likely, not the value in the middle. That's what this is for.
+
+## Uniform Distribution
 
 # References
 * [Person Atom Basics](https://hub.virtamate.com/wiki/person_atom_basics/)
