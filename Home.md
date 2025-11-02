@@ -14,17 +14,17 @@ BodyLanguage consists of the following modules (in order of more to less importa
 
 ## Getting Started
 
-It's nice to have you on board! You in for a treat!
-It all works out of the box; slap two or more people together and watch them go!
+BodyLanguage is meant to work out of the box.
+You can slap two or more people together and watch them go!
 Add a dildo, it will just join in. Then you can add all sorts of triggers, make someone
 scream as they come, dim the lights with arousal; there is no end to the possibilities.
 
-Follow the steps below to get started. We recommend using [CheesyPluginSuite](#get-started-with-cheesypluginsuite-recommended),
+Follow the steps below to get started. We recommend using [CheesyPluginSuite](#recommended-cheesypluginsuite),
 but feel free to use the manual approach instead if you want to exclude CheesyPluginSuite for some reason.
 
 ### Installing BodyLanguage and Cheesy's plugins
 
-#### CheesyPluginSuite (recommended)
+#### Recommended: CheesyPluginSuite
 
 > [!TIP]
 > CheesyPluginSuite will install all necessary dependencies needed by BodyLanguage and ShakeIt,
@@ -35,7 +35,7 @@ but feel free to use the manual approach instead if you want to exclude CheesyPl
     * If you downloaded the package manually, restart Virt-a-Mate.
 2. Add `CheesyPluginSuite` to Session Preset and save it to your default Session Preset.
 
-#### A-la-carte and manual installation
+#### Manual: A-la-carte Installation
 
 1. In Virt-a-Mate, install the following plugins, or download manually and put them into your `AddonPackages` folder:
     * [BodyLanguage](http://hub.virtamate.com/resources/cheesypluginsuite.39196/)
@@ -74,7 +74,7 @@ So your atoms are moving. What next? Here are some ideas to explore:
 > The following three are easiest to understand if you use an atom/person who is not involved in thrusting or
 > other movement.
 
-##### Add idle movements
+##### Add Idle Movements
 
    1. Navigate to the `Pose` tab.
    2. Click `Apply Idles (Global)` if unchecked (this is checked by default).
@@ -88,7 +88,7 @@ So your atoms are moving. What next? Here are some ideas to explore:
    3. Check the atoms you wish to have `Gaze` work on
    4. Your atoms should now be looking around the room.
 
-##### Add some 'directed' Movements
+##### Add 'Directed' Movements
 
    1. Select a body part which you'd want to move rhythmically (e.g. a hand).
    2. Move/adjust your pose to be in the 'middle' of the movement (e.g. move the hand to a 'waving' position)
