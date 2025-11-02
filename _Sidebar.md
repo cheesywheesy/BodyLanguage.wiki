@@ -1,6 +1,6 @@
 # BodyLanguage
 * [Welcome](https://github.com/cheesywheesy/BodyLanguage/wiki)
-* [Getting started](https://github.com/cheesywheesy/BodyLanguage/wiki/Getting-started)
+* [Getting Started](https://github.com/cheesywheesy/BodyLanguage/wiki/Home#Getting-Started)
 * [Common Concepts](https://github.com/cheesywheesy/BodyLanguage/wiki/Common-Concepts)
 * [Controls & Hotkeys](https://github.com/cheesywheesy/BodyLanguage/wiki/Hotkeys)
 * [FAQ](https://github.com/cheesywheesy/BodyLanguage/wiki/FAQ)
