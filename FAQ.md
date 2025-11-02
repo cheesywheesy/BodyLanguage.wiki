@@ -16,10 +16,11 @@ Source: [Discord](https://discord.com/channels/1141808417795743744/1141810474032
 
 ## Q: How do I set up a thigh job pose?
 
-A: Move the enter trigger for the vagina down to the thigh area:
-![[images/FAQ.ThighJob.1.png]]
-and uncheck `Prevent Pullout` option.
-![[images/FAQ.ThighJob.2.png]]
+A: Move the enter trigger for the vagina down to the thigh area and uncheck `Prevent Pullout` option.
+
+See below images for illustration.
+![Adjust Enter Trigger](images/FAQ.ThighJob.1.png)
+![Unset Prevent Pullout](images/FAQ.ThighJob.2.png)
 
 Source: [Discord](https://discord.com/channels/1141808417795743744/1141810474032312500/1235331112247492709)
 
@@ -59,9 +60,8 @@ A: In [[ReadMyLips]], under `Ahegao` tab, set `Emotes Enabled` to off.
 
 For example, set BJ lips morph zero at max depth and max at near zero?
 
-A: Yes, in the native VaM trigger UI, invert the start and end values of the trigger (set `start` to 1, `end` to 0).
+A: Yes, in the native VaM trigger UI, invert the start and end values of the trigger (set `start` to 1, `end` to 0). See below image illustrating the start and end intensity in VaM native trigger UI.
 
-> [!tip] Illustration - VaM native trigger UI
-> ![alt text](images/VaM_Trigger.png)
+![VaM Trigger UI](images/VaM_Trigger.png)
 
 Source: [Discord](https://discord.com/channels/1141808417795743744/1168360812499443814/1433180805974458540)
